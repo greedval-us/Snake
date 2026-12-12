@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26fd9f07df61a6541937efaae58241b5, type: 3}
+  m_Name: RewardedAdsConfig
+  m_EditorClassIdentifier: SnakeWords.Runtime::SnakeWords.RewardedAdsConfig
+  enableAdsInPlayer: 0
+  enableRewardedRevive: 1
+  enableRewardedEnergy: 1
+  enableInterstitial: 1
+  rewardedRevivePlacement: revive_continue
+  rewardedEnergyPlacement: energy_refill
+  interstitialPlacement: between_runs
+  appKey: 
+  rewardedAdUnitId: 
+  interstitialAdUnitId: 
+  interstitialGamesInterval: 3
+  interstitialCooldownSeconds: 120
+  interstitialGraceSeconds: 120
+  editorTestMode: 1

@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 5e7642c55b6aaa3408fce4e20598f7c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8544121150469856039
+    second: neon_0
+  - first:
+      213: 6834189229889883950
+    second: neon_1
+  - first:
+      213: -6605061918558100992
+    second: neon_2
+  - first:
+      213: 8540587809666518203
+    second: neon_3
+  - first:
+      213: 3546154497910444550
+    second: neon_4
+  - first:
+      213: 9178863684265150014
+    second: neon_5
+  - first:
+      213: -6969646351771305086
+    second: neon_6
+  - first:
+      213: 3727514207595947926
+    second: neon_7
+  - first:
+      213: -5726030503737108334
+    second: neon_8
+  - first:
+      213: 1058600568822637581
+    second: neon_9
+  - first:
+      213: -7400566378983386502
+    second: neon_10
+  - first:
+      213: 1166790894622867837
+    second: neon_11
+  - first:
+      213: -3405153146002290552
+    second: neon_12
+  - first:
+      213: 3357698506379095890
+    second: neon_13
+  - first:
+      213: -6480792973863917851
+    second: neon_14
+  - first:
+      213: 5169616108937462854
+    second: neon_15
+  - first:
+      213: 4801226078486686902
+    second: neon_16
+  - first:
+      213: 6022181103092572977
+    second: neon_17
+  - first:
+      213: 6063542936308420837
+    second: neon_18
+  - first:
+      213: -4986704432032629012
+    second: neon_19
+  - first:
+      213: 4971081033648619082
+    second: neon_20
+  - first:
+      213: -3745528080183031738
+    second: neon_21
+  - first:
+      213: -245300282749573217
+    second: neon_22
+  - first:
+      213: 2591320680266642940
+    second: neon_23
+  - first:
+      213: -4931687399174764475
+    second: neon_24
+  - first:
+      213: -3740231799610439896
+    second: neon_25
+  - first:
+      213: -6938197649940628659
+    second: neon_26
+  - first:
+      213: -4263245901989917234
+    second: neon_27
+  - first:
+      213: 3227685822564179157
+    second: neon_28
+  - first:
+      213: 1390331426024692593
+    second: neon_29
+  - first:
+      213: -4081254171455499928
+    second: neon_30
+  - first:
+      213: -6703832645628752760
+    second: neon_31
+  - first:
+      213: -5363352431951410440
+    second: neon_32
+  - first:
+      213: 3945955415748132887
+    second: neon_33
+  - first:
+      213: 1767432298734061032
+    second: neon_34
+  - first:
+      213: 3482742244757427631
+    second: neon_35
+  - first:
+      213: 4963553164530835460
+    second: neon_36
+  - first:
+      213: 4897767808138818349
+    second: neon_37
+  - first:
+      213: -7451588908623206977
+    second: neon_38
+  - first:
+      213: -5700801875302964407
+    second: neon_39
+  - first:
+      213: -421201611474923609
+    second: neon_40
+  - first:
+      213: 6030427465750249417
+    second: neon_41
+  - first:
+      213: -2754150867453708584
+    second: neon_42
+  - first:
+      213: 6726067209516132811
+    second: neon_43
+  - first:
+      213: -2987068143678903745
+    second: neon_44
+  - first:
+      213: -2357248182108334624
+    second: neon_45
+  - first:
+      213: 8232482478815025871
+    second: neon_46
+  - first:
+      213: -7188733363774914842
+    second: neon_47
+  - first:
+      213: 6840496768990915590
+    second: neon_48
+  - first:
+      213: 7219421071632792087
+    second: neon_49
+  - first:
+      213: -6378977600065806183
+    second: neon_50
+  - first:
+      213: 4073887541478114793
+    second: neon_51
+  - first:
+      213: 5289938269401346582
+    second: neon_52
+  - first:
+      213: 2414947636447791795
+    second: neon_53
+  - first:
+      213: 7323010203171090685
+    second: neon_54
+  - first:
+      213: -2081059333985307573
+    second: neon_55
+  - first:
+      213: 2125157906928928675
+    second: neon_56
+  - first:
+      213: 9016634746272780681
+    second: neon_57
+  - first:
+      213: 5119390309552006494
+    second: neon_58
+  - first:
+      213: -2355370249895030713
+    second: neon_59
+  - first:
+      213: 711403034733143177
+    second: neon_60
+  - first:
+      213: -6980397073286373527
+    second: neon_61
+  - first:
+      213: 7940007316867107732
+    second: neon_62
+  - first:
+      213: -6071833319045324688
+    second: neon_63
+  - first:
+      213: -1004966522516059053
+    second: neon_64
+  - first:
+      213: 2301804341517361089
+    second: neon_65
+  - first:
+      213: -4397855578229614741
+    second: neon_66
+  - first:
+      213: -8773535462251393503
+    second: neon_67
+  - first:
+      213: 5783868235623984050
+    second: neon_68
+  - first:
+      213: 8784242882548352746
+    second: neon_69
+  - first:
+      213: 6184363739665370099
+    second: neon_70
+  - first:
+      213: 917144393791849132
+    second: neon_71
+  - first:
+      213: -4070336984253414092
+    second: neon_72
+  - first:
+      213: 4627785131860876727
+    second: neon_73
+  - first:
+      213: -6713669825089403123
+    second: neon_74
+  - first:
+      213: -2968640280433459589
+    second: neon_75
+  - first:
+      213: 1401057275110361223
+    second: neon_76
+  - first:
+      213: -8869714278965343822
+    second: neon_77
+  - first:
+      213: 1258383523916159647
+    second: neon_78
+  - first:
+      213: -6429920161859061746
+    second: neon_79
+  - first:
+      213: 505247130954913917
+    second: neon_80
+  - first:
+      213: 1836696554605159822
+    second: neon_81
+  - first:
+      213: 581205981749199674
+    second: neon_82
+  - first:
+      213: 5178022556240491536
+    second: neon_83
+  - first:
+      213: -3275339612026603112
+    second: neon_84
+  - first:
+      213: 5855422148250761030
+    second: neon_85
+  - first:
+      213: 2970948450716956650
+    second: neon_86
+  - first:
+      213: 4491190706414031511
+    second: neon_87
+  - first:
+      213: 9195821910776651791
+    second: neon_88
+  - first:
+      213: 3306645195565437343
+    second: neon_89
+  - first:
+      213: 206804142419993197
+    second: neon_90
+  - first:
+      213: -8190908731758789104
+    second: neon_91
+  - first:
+      213: 1909245154968308593
+    second: neon_92
+  - first:
+      213: -488145393185673339
+    second: neon_93
+  - first:
+      213: 5580647841723825094
+    second: neon_94
+  - first:
+      213: 8900973092125585477
+    second: neon_95
+  - first:
+      213: -858509570330357519
+    second: neon_96
+  - first:
+      213: -7925228124547631358
+    second: neon_97
+  - first:
+      213: 6055827574461425878
+    second: neon_98
+  - first:
+      213: -1491980978773595783
+    second: neon_99
+  - first:
+      213: -5311124790340849271
+    second: neon_100
+  - first:
+      213: -4983369490025516509
+    second: neon_101
+  - first:
+      213: -6586786441122154757
+    second: neon_102
+  - first:
+      213: -5311879912685651908
+    second: neon_103
+  - first:
+      213: -429321237341631616
+    second: neon_104
+  - first:
+      213: -3132010771403378227
+    second: neon_105
+  - first:
+      213: 8641668066554331649
+    second: neon_106
+  - first:
+      213: 7175612137615112650
+    second: neon_107
+  - first:
+      213: 5619877909088398256
+    second: neon_108
+  - first:
+      213: 914829506161925455
+    second: neon_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Head
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69affee912ae8b14dbc8b1ede4868778
+      internalID: -1821554568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e0c5d88d2584b47b45bba3573acdda
+      internalID: -1074220935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Preview
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1fc4bde280944848a2ea782e6c3ee50
+      internalID: -225563704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801f7cfb7b8f76943b983492e1637fe7
+      internalID: 1347310078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obstacle
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab855f5fa05f7c47896f57fdc72524e
+      internalID: 908032692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Particle
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6b1c6dad0423f4a86bffee103b584c
+      internalID: -1102619576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c99c67f99ec7f0a4987324605b7bdb79
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Body: -1074220935
+      Floor: 1347310078
+      Head: -1821554568
+      Obstacle: 908032692
+      Particle: -1102619576
+      Preview: -225563704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

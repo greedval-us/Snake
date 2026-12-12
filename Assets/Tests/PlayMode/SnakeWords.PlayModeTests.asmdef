@@ -1,0 +1,7 @@
+{
+  "name": "SnakeWords.PlayModeTests",
+  "rootNamespace": "SnakeWords.Tests",
+  "references": ["SnakeWords.Runtime", "Unity.TextMeshPro", "Unity.InputSystem", "UnityEngine.UI", "Unity.Localization", "Unity.ResourceManager"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

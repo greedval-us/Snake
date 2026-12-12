@@ -1,0 +1,1404 @@
+{
+    "entries": [
+        {
+            "russian": " звёзд",
+            "english": " stars"
+        },
+        {
+            "russian": "Удержание — ускорение   •   Стрелки / WASD",
+            "english": "Hold to speed up   •   Arrow keys / WASD"
+        },
+        {
+            "russian": "Запас восстановлен",
+            "english": "Energy refilled"
+        },
+        {
+            "russian": "Игра окончена",
+            "english": "Game over"
+        },
+        {
+            "russian": "Играть",
+            "english": "Play"
+        },
+        {
+            "russian": "Тест покупки: выберите результат.",
+            "english": "Purchase test: choose an outcome."
+        },
+        {
+            "russian": "Облики",
+            "english": "Styles"
+        },
+        {
+            "russian": "Сложная",
+            "english": "Hard"
+        },
+        {
+            "russian": "Покупка сохранена. Спасибо!",
+            "english": "Purchase saved. Thank you!"
+        },
+        {
+            "russian": "Нажми стрелку, чтобы продолжить",
+            "english": "Press an arrow to continue"
+        },
+        {
+            "russian": "Собирай буквы по порядку",
+            "english": "Collect the letters in order"
+        },
+        {
+            "russian": "Подтвердить награду",
+            "english": "Confirm reward"
+        },
+        {
+            "russian": "XP не начислен",
+            "english": "No XP added"
+        },
+        {
+            "russian": "Счёт",
+            "english": "Score"
+        },
+        {
+            "russian": "Титул: Начинающий",
+            "english": "Title: Beginner"
+        },
+        {
+            "russian": "Энергия закончилась",
+            "english": "Out of energy"
+        },
+        {
+            "russian": "Уровень ",
+            "english": "Level "
+        },
+        {
+            "russian": "Тестовая награда (редактор)",
+            "english": "Test reward (Editor)"
+        },
+        {
+            "russian": "Оригами",
+            "english": "Origami"
+        },
+        {
+            "russian": "Сейчас нет рекламы. Энергия восстановится автоматически.",
+            "english": "No video is available. Energy refills automatically."
+        },
+        {
+            "russian": "Мастер слов",
+            "english": "Word master"
+        },
+        {
+            "russian": "Дракон",
+            "english": "Dragon"
+        },
+        {
+            "russian": "Светящиеся дорожки, электрические искры и цифровое поле.",
+            "english": "Glowing circuits, electric sparks and a digital board."
+        },
+        {
+            "russian": "Магазин и облики",
+            "english": "Shop and styles"
+        },
+        {
+            "russian": "Проведи пальцем в сторону хода. Держи палец на поле для ускорения.",
+            "english": "Swipe in the direction you want to move. Keep a finger on the board to speed up."
+        },
+        {
+            "russian": "Следующая буква подсвечена. Остальные жди по порядку.",
+            "english": "The next letter glows. Collect the others in order."
+        },
+        {
+            "russian": "Тест в редакторе: выберите результат",
+            "english": "Editor test: choose an outcome"
+        },
+        {
+            "russian": "Лесная",
+            "english": "Forest"
+        },
+        {
+            "russian": "Классика",
+            "english": "Classic"
+        },
+        {
+            "russian": "Острые бумажные складки, конфетти и поле из рисовой бумаги.",
+            "english": "Crisp paper folds, confetti and a rice paper board."
+        },
+        {
+            "russian": "Серия",
+            "english": "Combo"
+        },
+        {
+            "russian": "Ошибка оплаты",
+            "english": "Payment error"
+        },
+        {
+            "russian": "Для энергии нужны два свободных места.",
+            "english": "Make room for 2 energy first."
+        },
+        {
+            "russian": "Ошибка показа",
+            "english": "Playback error"
+        },
+        {
+            "russian": "Уже куплено",
+            "english": "Purchased"
+        },
+        {
+            "russian": "Тест: магазин вернул ошибку.",
+            "english": "Test: the store returned an error."
+        },
+        {
+            "russian": "Пауза",
+            "english": "Paused"
+        },
+        {
+            "russian": "Покупка восстановлена.",
+            "english": "Purchase restored."
+        },
+        {
+            "russian": "Обходи хвост и блоки",
+            "english": "Avoid your tail and blocks"
+        },
+        {
+            "russian": "Доступен • 1 энергия",
+            "english": "Ready • 1 energy"
+        },
+        {
+            "russian": "Запас энергии",
+            "english": "Your energy"
+        },
+        {
+            "russian": "Нажми стрелку, чтобы повернуть. Удерживай её для ускорения.",
+            "english": "Press an arrow to turn. Hold it to speed up."
+        },
+        {
+            "russian": "Настройки",
+            "english": "Settings"
+        },
+        {
+            "russian": "Вкл",
+            "english": "On"
+        },
+        {
+            "russian": "СЛОВО",
+            "english": "WORDS"
+        },
+        {
+            "russian": "КОТ: сначала К, затем О, потом Т.",
+            "english": "CAT: first C, then A, then T."
+        },
+        {
+            "russian": "\nСчёт: ",
+            "english": "\nScore: "
+        },
+        {
+            "russian": "Начать уровень • 1 энергия",
+            "english": "Play level • 1 energy"
+        },
+        {
+            "russian": "Сложность",
+            "english": "Difficulty"
+        },
+        {
+            "russian": "Тест: покупка отменена.",
+            "english": "Test: purchase cancelled."
+        },
+        {
+            "russian": "Ошибка! Начни слово заново",
+            "english": "Wrong letter! Start the word again"
+        },
+        {
+            "russian": "Недоступно",
+            "english": "Unavailable"
+        },
+        {
+            "russian": "Красота без преимуществ в игре",
+            "english": "A fresh look, the same fair game"
+        },
+        {
+            "russian": "Один раз за попытку",
+            "english": "Once per game"
+        },
+        {
+            "russian": "Удерживай палец для ускорения",
+            "english": "Hold your finger down to speed up"
+        },
+        {
+            "russian": "Ежедневные задания",
+            "english": "Daily tasks"
+        },
+        {
+            "russian": "Лучший счёт: ",
+            "english": "Best score: "
+        },
+        {
+            "russian": "На время",
+            "english": "Timed"
+        },
+        {
+            "russian": "Бесплатный пропуск",
+            "english": "Free season pass"
+        },
+        {
+            "russian": "Собирай без ошибок и получай больше очков.",
+            "english": "Collect without mistakes to earn more points."
+        },
+        {
+            "russian": "Подтвердить покупку",
+            "english": "Confirm purchase"
+        },
+        {
+            "russian": "Пополнения обновятся через ",
+            "english": "Refills reset in "
+        },
+        {
+            "russian": "Забрать",
+            "english": "Claim"
+        },
+        {
+            "russian": "Звёзды: ",
+            "english": "Stars: "
+        },
+        {
+            "russian": "Нажми стрелку, чтобы начать",
+            "english": "Press an arrow to start"
+        },
+        {
+            "russian": "Запас энергии полон",
+            "english": "Energy is full"
+        },
+        {
+            "russian": "Мятная",
+            "english": "Mint"
+        },
+        {
+            "russian": "Просмотр отменён. Энергия не начислена.",
+            "english": "Video cancelled. No energy was added."
+        },
+        {
+            "russian": "Продолжить",
+            "english": "Resume"
+        },
+        {
+            "russian": "Переходи к следующему слову",
+            "english": "Continue to the next word"
+        },
+        {
+            "russian": "Просмотр закрыт. Энергия не начислена.",
+            "english": "Video closed. No energy was added."
+        },
+        {
+            "russian": "Закрыть тест рекламы",
+            "english": "Close test ad"
+        },
+        {
+            "russian": "блоков",
+            "english": "blocks"
+        },
+        {
+            "russian": "Обязательная реклама отключена. Бонусные видео доступны по желанию.",
+            "english": "Forced ads removed. Reward videos are optional."
+        },
+        {
+            "russian": "Награда +",
+            "english": "Reward +"
+        },
+        {
+            "russian": "В главное меню",
+            "english": "Back to main menu"
+        },
+        {
+            "russian": "Постоянный набор • без преимуществ",
+            "english": "Permanent style • cosmetic only"
+        },
+        {
+            "russian": "Тест рекламы в редакторе выключен в RewardedAdsConfig.",
+            "english": "Editor ad test is disabled in RewardedAdsConfig."
+        },
+        {
+            "russian": "Свайп",
+            "english": "Swipe"
+        },
+        {
+            "russian": "Глянцевое желе, пузырьки и рифлёное стекло морского поля.",
+            "english": "Glossy jelly, bubbles and a sea board of textured glass."
+        },
+        {
+            "russian": "Змейка подождёт.",
+            "english": "Your snake can wait."
+        },
+        {
+            "russian": "Собери цитату по словам",
+            "english": "Build the quote word by word"
+        },
+        {
+            "russian": "Небольшие цели — по 30 XP за каждую.",
+            "english": "Small goals worth 30 XP each."
+        },
+        {
+            "russian": "   |   Длина: ",
+            "english": "   |   Length: "
+        },
+        {
+            "russian": "Неоновая",
+            "english": "Neon"
+        },
+        {
+            "russian": "блока",
+            "english": "blocks"
+        },
+        {
+            "russian": "Кампания цитат",
+            "english": "Quote campaign"
+        },
+        {
+            "russian": "Покупки пока недоступны. Попробуйте позже.",
+            "english": "Purchases are unavailable. Please try again later."
+        },
+        {
+            "russian": "Тест покупки",
+            "english": "Purchase test"
+        },
+        {
+            "russian": "Стены",
+            "english": "Walls"
+        },
+        {
+            "russian": "Начни со свайпа",
+            "english": "Start with a swipe"
+        },
+        {
+            "russian": "Видео пока недоступно. Можно начать заново.",
+            "english": "No video available. You can play again."
+        },
+        {
+            "russian": "На главную",
+            "english": "Home"
+        },
+        {
+            "russian": "Начать заново",
+            "english": "Play again"
+        },
+        {
+            "russian": "Без энергии • Без ограничения времени",
+            "english": "No energy • No time limit"
+        },
+        {
+            "russian": "Откроется за ",
+            "english": "Unlocks at "
+        },
+        {
+            "russian": "Уровень пройден",
+            "english": "Level complete"
+        },
+        {
+            "russian": "Обходи лишние буквы и хвост",
+            "english": "Avoid decoys and your tail"
+        },
+        {
+            "russian": "Управляй стрелками",
+            "english": "Steer with arrows"
+        },
+        {
+            "russian": "Не удалось сохранить покупку. Магазин повторит её при следующем подключении.",
+            "english": "Could not save the purchase. The store will retry when it reconnects."
+        },
+        {
+            "russian": "Карта",
+            "english": "Map"
+        },
+        {
+            "russian": "Тест: покупки проверены.",
+            "english": "Test: purchases checked."
+        },
+        {
+            "russian": "Уровень пройден с продолжением",
+            "english": "Level completed with a continue"
+        },
+        {
+            "russian": "Назад",
+            "english": "Back"
+        },
+        {
+            "russian": "Открыта за ",
+            "english": "Unlocked at "
+        },
+        {
+            "russian": "Просмотр видео…",
+            "english": "Watching video…"
+        },
+        {
+            "russian": "+1 через 20:00",
+            "english": "+1 in 20:00"
+        },
+        {
+            "russian": "Грани прозрачного самоцвета, осколки и ледяные плитки.",
+            "english": "Clear gemstone facets, shards and icy tiles."
+        },
+        {
+            "russian": "Классика и кампания цитат",
+            "english": "Classic and the quote campaign"
+        },
+        {
+            "russian": "Звук",
+            "english": "Sound"
+        },
+        {
+            "russian": "Счёт: 0   |   Длина: 4",
+            "english": "Score: 0   |   Length: 4"
+        },
+        {
+            "russian": "Новые задания через 00:00:00",
+            "english": "New tasks in 00:00:00"
+        },
+        {
+            "russian": "Знаток слов",
+            "english": "Word expert"
+        },
+        {
+            "russian": "Карта уровней",
+            "english": "Level map"
+        },
+        {
+            "russian": " блоков   •   ",
+            "english": " blocks   •   "
+        },
+        {
+            "russian": "Не удалось открыть покупку. Попробуйте позже.",
+            "english": "Could not open the purchase. Please try again later."
+        },
+        {
+            "russian": "\nДоступно пополнений сегодня: ",
+            "english": "\nRefills left today: "
+        },
+        {
+            "russian": "КОТ",
+            "english": "CAT"
+        },
+        {
+            "russian": "Вибрация",
+            "english": "Vibration"
+        },
+        {
+            "russian": "Доступна всем",
+            "english": "Free for everyone"
+        },
+        {
+            "russian": "Собирай буквы по порядку",
+            "english": "Collect letters in order"
+        },
+        {
+            "russian": "Выбрать",
+            "english": "Select"
+        },
+        {
+            "russian": "Кампания пройдена",
+            "english": "Campaign complete"
+        },
+        {
+            "russian": "Закрыть без награды",
+            "english": "Close without reward"
+        },
+        {
+            "russian": "Ошибка",
+            "english": "Error"
+        },
+        {
+            "russian": "Темп: ",
+            "english": "Speed: "
+        },
+        {
+            "russian": "Тестовый режим редактора. Настоящая реклама не показывается.",
+            "english": "Editor test mode. No real ad is shown."
+        },
+        {
+            "russian": "Продолжение получено",
+            "english": "Continue received"
+        },
+        {
+            "russian": "Ожидание подтверждения",
+            "english": "Await confirmation"
+        },
+        {
+            "russian": "Сыграно партий",
+            "english": "Games played"
+        },
+        {
+            "russian": "   •   Слово ",
+            "english": "   •   Word "
+        },
+        {
+            "russian": "Энергия закончилась. Отдохни или посмотри рекламу",
+            "english": "Out of energy. Take a break or watch an ad"
+        },
+        {
+            "russian": "Звук, управление и правила игры.",
+            "english": "Sound, controls and game rules."
+        },
+        {
+            "russian": "Тест рекламы в редакторе: выберите награду, отмену или ошибку.",
+            "english": "Editor ad test: choose reward, cancel or error."
+        },
+        {
+            "russian": "Ожидаем ответ Google Play…",
+            "english": "Waiting for Google Play…"
+        },
+        {
+            "russian": "Открыть пропуск",
+            "english": "Open season pass"
+        },
+        {
+            "russian": "На сегодня лимит исчерпан",
+            "english": "Daily limit reached"
+        },
+        {
+            "russian": "Слов: ",
+            "english": "Words: "
+        },
+        {
+            "russian": "+100 очков",
+            "english": "+100 points"
+        },
+        {
+            "russian": "Реклама готова.",
+            "english": "Ad ready."
+        },
+        {
+            "russian": "Убирает обязательную рекламу навсегда. Видео за награду остаются добровольными.",
+            "english": "Removes mandatory ads permanently. Rewarded videos remain optional."
+        },
+        {
+            "russian": "Не удалось подключиться к магазину. Попробуйте позже.",
+            "english": "Could not connect to the store. Please try again later."
+        },
+        {
+            "russian": "Цитаты • кампания",
+            "english": "Quotes • campaign"
+        },
+        {
+            "russian": "Дневной лимит рекламы исчерпан. Он обновится в полночь UTC.",
+            "english": "Daily ad limit reached. It resets at midnight UTC."
+        },
+        {
+            "russian": "Тест магазина в редакторе. Реальные деньги не списываются.",
+            "english": "Editor store test. No real money is charged."
+        },
+        {
+            "russian": "Облики змейки и поля",
+            "english": "Snake and board styles"
+        },
+        {
+            "russian": "Слов собрано: ",
+            "english": "Words collected: "
+        },
+        {
+            "russian": "Слова подряд дают серию",
+            "english": "Build a combo with words"
+        },
+        {
+            "russian": "Собирай цитаты известных людей по словам.",
+            "english": "Build famous people's quotes word by word."
+        },
+        {
+            "russian": "Твои результаты за всё время.",
+            "english": "Your all-time records."
+        },
+        {
+            "russian": "Длина",
+            "english": "Length"
+        },
+        {
+            "russian": "Соберите 3 слова",
+            "english": "Complete 3 words"
+        },
+        {
+            "russian": "Расти за правильные буквы",
+            "english": "Grow with correct letters"
+        },
+        {
+            "russian": "+2 энергии",
+            "english": "+2 energy"
+        },
+        {
+            "russian": "Сначала пройди предыдущий уровень",
+            "english": "Complete the previous level first"
+        },
+        {
+            "russian": "Собери цитату в кампании",
+            "english": "Build quotes in the campaign"
+        },
+        {
+            "russian": "Куплено",
+            "english": "Owned"
+        },
+        {
+            "russian": "Понятно",
+            "english": "Got it"
+        },
+        {
+            "russian": "Собрано 0 / 3",
+            "english": "Collected 0 / 3"
+        },
+        {
+            "russian": "Запас энергии полон. Можно начать уровень.",
+            "english": "Energy is full. Start a level!"
+        },
+        {
+            "russian": "Начни со стрелки",
+            "english": "Start with an arrow"
+        },
+        {
+            "russian": "Подготавливаем рекламу…",
+            "english": "Preparing video…"
+        },
+        {
+            "russian": "Новое слово. Змейка продолжает расти",
+            "english": "New word. Your snake keeps growing"
+        },
+        {
+            "russian": "Рекорды",
+            "english": "Records"
+        },
+        {
+            "russian": "Продолжим собирать слова.",
+            "english": "Let's collect more words."
+        },
+        {
+            "russian": "Нажимай стрелки внизу. Свайп — в настройках.",
+            "english": "Tap the arrows below. Swipe is in Settings."
+        },
+        {
+            "russian": "Ошибка видео. Продолжение не использовано.",
+            "english": "Video error. Your continue is still available."
+        },
+        {
+            "russian": "Только редактор. Деньги не списываются.",
+            "english": "Editor only. No real charge."
+        },
+        {
+            "russian": "Следующее слово цитаты",
+            "english": "Next word of the quote"
+        },
+        {
+            "russian": "Начни стрелкой или свайпом",
+            "english": "Start with an arrow or swipe"
+        },
+        {
+            "russian": "Реклама пока недоступна: подключение LevelPlay не завершено.",
+            "english": "Ads are not available yet. Please try again later."
+        },
+        {
+            "russian": "Верная буква даёт 10 очков. За слова без ошибок растёт бонус.",
+            "english": "Each correct letter earns 10 points. Complete words without mistakes to grow your bonus."
+        },
+        {
+            "russian": "Собрать первое слово",
+            "english": "Collect your first word"
+        },
+        {
+            "russian": "Счёт: 130\nДлина змейки: 7",
+            "english": "Score: 130\nSnake length: 7"
+        },
+        {
+            "russian": "Переход",
+            "english": "Wrap"
+        },
+        {
+            "russian": "Следующий уровень • 1 энергия",
+            "english": "Next level • 1 energy"
+        },
+        {
+            "russian": "Слово собрано",
+            "english": "Word complete"
+        },
+        {
+            "russian": "Продолжение для этой попытки уже недоступно.",
+            "english": "A continue is no longer available for this run."
+        },
+        {
+            "russian": "Продолжаем! Счёт и собранные буквы сохранены",
+            "english": "Keep going! Your score and letters are saved"
+        },
+        {
+            "russian": "Столкновение с препятствием",
+            "english": "You hit an obstacle"
+        },
+        {
+            "russian": "Реклама пока недоступна: рекламный SDK не подключён.",
+            "english": "Ads are not available yet. Please try again later."
+        },
+        {
+            "russian": "<  Назад",
+            "english": "<  Back"
+        },
+        {
+            "russian": "Энергия закончилась. Она восстановится со временем.",
+            "english": "Out of energy. It refills over time."
+        },
+        {
+            "russian": "Ступень ",
+            "english": "Tier "
+        },
+        {
+            "russian": "Отменить",
+            "english": "Cancel"
+        },
+        {
+            "russian": "Верная буква удлиняет змейку",
+            "english": "Correct letters grow your snake"
+        },
+        {
+            "russian": "Не удалось проверить покупку. Она не была подтверждена.",
+            "english": "Could not verify the purchase. It was not confirmed."
+        },
+        {
+            "russian": "Все буквы уже на поле",
+            "english": "Every letter is on the board"
+        },
+        {
+            "russian": "Соберите 15 верных букв",
+            "english": "Collect 15 correct letters"
+        },
+        {
+            "russian": "Отлично!",
+            "english": "Great!"
+        },
+        {
+            "russian": "Звук и вибрация",
+            "english": "Audio and vibration"
+        },
+        {
+            "russian": "Змейке стало тесно.",
+            "english": "The snake ran out of space."
+        },
+        {
+            "russian": "Металлические пластины, шестерёнки и заводская стальная сетка.",
+            "english": "Metal plates, gears and a steel factory grid."
+        },
+        {
+            "russian": "Собиратель слов",
+            "english": "Word collector"
+        },
+        {
+            "russian": "Достижения",
+            "english": "Achievements"
+        },
+        {
+            "russian": "Блоки",
+            "english": "Blocks"
+        },
+        {
+            "russian": "Для +2 энергии нужны два свободных места.",
+            "english": "Make room for +2 energy first."
+        },
+        {
+            "russian": "Награда начислена: до +5 энергии.",
+            "english": "Reward received: up to +5 energy."
+        },
+        {
+            "russian": "Язык",
+            "english": "Language"
+        },
+        {
+            "russian": "блок",
+            "english": "block"
+        },
+        {
+            "russian": "Пройдите 1 уровень",
+            "english": "Complete 1 level"
+        },
+        {
+            "russian": "К О Т",
+            "english": "C A T"
+        },
+        {
+            "russian": "Удар о тело или блок завершает игру. В режиме «Переход» края поля соединены.",
+            "english": "Hitting your body or a block ends the run. With Wrap on, opposite edges connect."
+        },
+        {
+            "russian": "Режимы игры",
+            "english": "Game modes"
+        },
+        {
+            "russian": "Счёт: ",
+            "english": "Score: "
+        },
+        {
+            "russian": "Тест: покупка ждёт одобрения. Награда ещё не выдана.",
+            "english": "Test: purchase awaiting approval. No reward granted yet."
+        },
+        {
+            "russian": "Следующая цитата • уровень ",
+            "english": "Next quote • level "
+        },
+        {
+            "russian": "В процессе",
+            "english": "In progress"
+        },
+        {
+            "russian": "Тест видео в редакторе",
+            "english": "Editor video test"
+        },
+        {
+            "russian": "Тест рекламы в редакторе выключен.",
+            "english": "Editor ad test is disabled."
+        },
+        {
+            "russian": " • остаются у тебя",
+            "english": " • yours to keep"
+        },
+        {
+            "russian": "Ваш счёт",
+            "english": "Your score"
+        },
+        {
+            "russian": "Мягкая чешуя, листья и мшистая каменная тропа.",
+            "english": "Soft scales, drifting leaves and a mossy stone path."
+        },
+        {
+            "russian": "Лёгкая",
+            "english": "Easy"
+        },
+        {
+            "russian": "Неверная буква сбивает серию, но не удлиняет хвост.",
+            "english": "Wrong letters reset your combo without growing your tail."
+        },
+        {
+            "russian": "Закрыт",
+            "english": "Locked"
+        },
+        {
+            "russian": " дн.   •   Все награды бесплатны",
+            "english": " days   •   All rewards are free"
+        },
+        {
+            "russian": "Магазин",
+            "english": "Shop"
+        },
+        {
+            "russian": "Обязательные показы отключаются навсегда. Бонусные видео — по желанию.",
+            "english": "Remove forced ads forever. Reward videos stay optional."
+        },
+        {
+            "russian": "Откроется после уровня ",
+            "english": "Unlocks after level "
+        },
+        {
+            "russian": "Награда сейчас недоступна: запас энергии или дневной лимит заполнен.",
+            "english": "Reward unavailable: energy is full or the daily limit is reached."
+        },
+        {
+            "russian": "Не все покупки удалось сохранить или проверить. Попробуйте восстановление позже.",
+            "english": "Some purchases could not be saved or verified. Try restoring later."
+        },
+        {
+            "russian": "Верно! Продолжай собирать слово",
+            "english": "Correct! Keep building the word"
+        },
+        {
+            "russian": "Слов: 0   |   Длина: 4",
+            "english": "Words: 0   |   Length: 4"
+        },
+        {
+            "russian": "Свайпни по полю, чтобы продолжить",
+            "english": "Swipe on the board to continue"
+        },
+        {
+            "russian": "Реклама пока недоступна",
+            "english": "Video unavailable"
+        },
+        {
+            "russian": "Продолжение уже использовано",
+            "english": "Continue already used"
+        },
+        {
+            "russian": "Нажми стрелку для старта. Свайпы — в настройках.",
+            "english": "Press an arrow to start. Switch to swipes in Settings."
+        },
+        {
+            "russian": "Уровень пройден!",
+            "english": "Level complete!"
+        },
+        {
+            "russian": "Закрыто",
+            "english": "Closed"
+        },
+        {
+            "russian": "Слово дня",
+            "english": "Daily words"
+        },
+        {
+            "russian": "Один раз за попытку • счёт и буквы сохранятся",
+            "english": "Once per run • keep your score and letters"
+        },
+        {
+            "russian": "Уровень 1",
+            "english": "Level 1"
+        },
+        {
+            "russian": "Новые задания через ",
+            "english": "New tasks in "
+        },
+        {
+            "russian": "На поле появятся новые препятствия.\n",
+            "english": "New obstacles will appear on the board.\n"
+        },
+        {
+            "russian": "Для ускорения удерживай стрелку. При свайпах держи палец на поле.",
+            "english": "Hold an arrow to speed up. With swipes, keep a finger on the board."
+        },
+        {
+            "russian": "Собирай слово по одной букве.",
+            "english": "Build each word one letter at a time."
+        },
+        {
+            "russian": "Набор приобретён",
+            "english": "Style purchased"
+        },
+        {
+            "russian": "Восстановить покупки",
+            "english": "Restore purchases"
+        },
+        {
+            "russian": "Словолов",
+            "english": "Word catcher"
+        },
+        {
+            "russian": " звёзд • без расходования",
+            "english": " stars • keep your stars"
+        },
+        {
+            "russian": "Космос",
+            "english": "Cosmic"
+        },
+        {
+            "russian": "Ступени ",
+            "english": "Tiers "
+        },
+        {
+            "russian": "Медная броня, огненные искры и вулканический базальт.",
+            "english": "Copper armour, fiery sparks and volcanic basalt."
+        },
+        {
+            "russian": "Играй, получай XP и забирай награды.",
+            "english": "Play, earn XP and claim rewards."
+        },
+        {
+            "russian": "Свайпни по полю, чтобы начать",
+            "english": "Swipe on the board to start"
+        },
+        {
+            "russian": "Новое слово. Обходи препятствия.",
+            "english": "New word. Avoid the obstacles."
+        },
+        {
+            "russian": "Правила меняются в свободных режимах.\nВ кампании края соединены, подсказки включены.",
+            "english": "Rules apply to free modes.\nCampaign: wraparound edges and hints on."
+        },
+        {
+            "russian": "Ещё ",
+            "english": "Need "
+        },
+        {
+            "russian": "Время вышло. Отличная тренировка!",
+            "english": "Time is up. Great practice!"
+        },
+        {
+            "russian": "Выбран",
+            "english": "Selected"
+        },
+        {
+            "russian": "Змейка слов",
+            "english": "Word Snake"
+        },
+        {
+            "russian": "До нового сезона: ",
+            "english": "Next season in: "
+        },
+        {
+            "russian": "После рекламы продолжим.",
+            "english": "We'll continue after the ad."
+        },
+        {
+            "russian": "Дальше: +",
+            "english": "Next: +"
+        },
+        {
+            "russian": "\nДлина змейки: ",
+            "english": "\nSnake length: "
+        },
+        {
+            "russian": "Титул: ",
+            "english": "Title: "
+        },
+        {
+            "russian": "Слова идут по порядку. Ошибка сохраняет буквы.",
+            "english": "Collect words in order. Mistakes keep your letters."
+        },
+        {
+            "russian": "Нет места",
+            "english": "No room"
+        },
+        {
+            "russian": "Продолжить • видео",
+            "english": "Continue • video"
+        },
+        {
+            "russian": "Лучший счёт",
+            "english": "Best score"
+        },
+        {
+            "russian": "Столкновение с хвостом",
+            "english": "You hit your tail"
+        },
+        {
+            "russian": " очков",
+            "english": " points"
+        },
+        {
+            "russian": "Начать игру",
+            "english": "Start playing"
+        },
+        {
+            "russian": "Покупка сохранена. Магазин повторит подтверждение при следующем подключении.",
+            "english": "Purchase saved. The store will retry confirmation when it reconnects."
+        },
+        {
+            "russian": "Собрано слов",
+            "english": "Words collected"
+        },
+        {
+            "russian": "Новичок",
+            "english": "Beginner"
+        },
+        {
+            "russian": "Такого уровня пока нет",
+            "english": "This level is not available"
+        },
+        {
+            "russian": "Свайп — поворот",
+            "english": "Swipe to turn"
+        },
+        {
+            "russian": "Уровни",
+            "english": "Levels"
+        },
+        {
+            "russian": "Видео закрыто. Продолжение не использовано.",
+            "english": "Video closed. Your continue is still available."
+        },
+        {
+            "russian": "Игра\nокончена",
+            "english": "Game\nover"
+        },
+        {
+            "russian": "Не удалось обновить магазин. Попробуйте позже.",
+            "english": "Could not refresh the store. Please try again later."
+        },
+        {
+            "russian": "Тест магазина в редакторе выключен.",
+            "english": "Editor store test is disabled."
+        },
+        {
+            "russian": "Сезон: 30 дней",
+            "english": "Season: 30 days"
+        },
+        {
+            "russian": " клеток/сек",
+            "english": " cells/sec"
+        },
+        {
+            "russian": "Выполнено",
+            "english": "Completed"
+        },
+        {
+            "russian": "Выкл",
+            "english": "Off"
+        },
+        {
+            "russian": "Неоновая змейка и ночное поле. Оформление без преимуществ в игре.",
+            "english": "A neon snake and a night board. Cosmetic only, with no gameplay advantage."
+        },
+        {
+            "russian": "Управление",
+            "english": "Controls"
+        },
+        {
+            "russian": "Текущий счёт: ",
+            "english": "Current score: "
+        },
+        {
+            "russian": "Просмотр рекламы…",
+            "english": "Watching ad…"
+        },
+        {
+            "russian": "Тест: покупка подтверждена.",
+            "english": "Test: purchase confirmed."
+        },
+        {
+            "russian": "Получить 3 звезды за уровень",
+            "english": "Earn 3 stars on a level"
+        },
+        {
+            "russian": "Завершить первую цитату",
+            "english": "Complete your first quote"
+        },
+        {
+            "russian": "Не удалось открыть видео. Продолжение не использовано.",
+            "english": "Could not open video. Your continue is still available."
+        },
+        {
+            "russian": "Звёзды: 3 / 3",
+            "english": "Stars: 3 / 3"
+        },
+        {
+            "russian": "Получено",
+            "english": "Claimed"
+        },
+        {
+            "russian": "Пройден • Звёзды ",
+            "english": "Completed • Stars "
+        },
+        {
+            "russian": "Свайп — поворот   •   WASD / стрелки",
+            "english": "Swipe to turn   •   WASD / arrow keys"
+        },
+        {
+            "russian": "<  В меню",
+            "english": "<  Main menu"
+        },
+        {
+            "russian": "В меню",
+            "english": "Main menu"
+        },
+        {
+            "russian": "Проверяем покупки…",
+            "english": "Checking purchases…"
+        },
+        {
+            "russian": " слов   •   ",
+            "english": " words   •   "
+        },
+        {
+            "russian": "Один раз за попытку • счёт и буквы сохранятся",
+            "english": "Once per game • keep your score and letters"
+        },
+        {
+            "russian": "Ошибка рекламы. Энергия не начислена.",
+            "english": "Ad error. No energy was added."
+        },
+        {
+            "russian": "Каждая буква — новый шанс.",
+            "english": "Every letter is a fresh chance."
+        },
+        {
+            "russian": "Все буквы на поле. Собирай их по порядку.",
+            "english": "All letters are on the board. Collect them in order."
+        },
+        {
+            "russian": " цитат",
+            "english": " quotes"
+        },
+        {
+            "russian": "Робот",
+            "english": "Robot"
+        },
+        {
+            "russian": "Награда получена",
+            "english": "Reward claimed"
+        },
+        {
+            "russian": "Как играть",
+            "english": "How to play"
+        },
+        {
+            "russian": " уровней • 1 энергия за попытку",
+            "english": " levels • 1 energy per try"
+        },
+        {
+            "russian": "Смотреть рекламу • +",
+            "english": "Watch video • +"
+        },
+        {
+            "russian": " энергии",
+            "english": " energy"
+        },
+        {
+            "russian": "Энергия уже заполнена.",
+            "english": "Energy is already full."
+        },
+        {
+            "russian": "Тест в редакторе",
+            "english": "Editor test"
+        },
+        {
+            "russian": "Неон",
+            "english": "Neon"
+        },
+        {
+            "russian": "Для «КОТ» собери К, О, Т. В кампании и на лёгкой сложности нужная буква подсвечена.",
+            "english": "For CAT, collect C, A, then T. In the campaign and on Easy, the next letter glows."
+        },
+        {
+            "russian": "Без рекламы",
+            "english": "Remove ads"
+        },
+        {
+            "russian": "Повторить • 1 энергия",
+            "english": "Replay • 1 energy"
+        },
+        {
+            "russian": "Тест в редакторе. Выберите результат показа.",
+            "english": "Editor test. Choose a playback outcome."
+        },
+        {
+            "russian": "Стрелки",
+            "english": "Arrows"
+        },
+        {
+            "russian": "Награда начислена. Можно продолжить игру.",
+            "english": "Reward added. Ready to play!"
+        },
+        {
+            "russian": "Тест межстраничной рекламы в редакторе.",
+            "english": "Editor interstitial ad test."
+        },
+        {
+            "russian": "   •   Прогресс сохранён",
+            "english": "   •   Progress saved"
+        },
+        {
+            "russian": " пройдено   •   Звёзды ",
+            "english": " completed   •   Stars "
+        },
+        {
+            "russian": "Не удалось открыть рекламу. Энергия не начислена.",
+            "english": "Could not open the ad. No energy was added."
+        },
+        {
+            "russian": "Звёздная пыль, плавный силуэт и галактические плитки.",
+            "english": "Stardust, a flowing silhouette and galactic tiles."
+        },
+        {
+            "russian": "Музыка",
+            "english": "Music"
+        },
+        {
+            "russian": "Награда начисляется после полного просмотра.",
+            "english": "Finish the video to receive your reward."
+        },
+        {
+            "russian": "Тест рекламы в редакторе: результат выбирается вручную.",
+            "english": "Editor ad test: choose the outcome manually."
+        },
+        {
+            "russian": "Правила игры",
+            "english": "Game rules"
+        },
+        {
+            "russian": "Не та буква. Собранные буквы сохранены",
+            "english": "Wrong letter. Your collected letters are kept"
+        },
+        {
+            "russian": "Видео пока недоступно. Можно начать заново.",
+            "english": "Video is unavailable. You can start again."
+        },
+        {
+            "russian": "Границы поля",
+            "english": "Board edges"
+        },
+        {
+            "russian": "Буквы ",
+            "english": "Letters "
+        },
+        {
+            "russian": "\nС продолжением • не более 2 звёзд",
+            "english": "\nUsed continue • up to 2 stars"
+        },
+        {
+            "russian": "Столкновение со стеной",
+            "english": "You hit a wall"
+        },
+        {
+            "russian": "+1 через ",
+            "english": "+1 in "
+        },
+        {
+            "russian": "Поле заполнено! Ты собрал всю змейку.",
+            "english": "Board full! Your snake filled the board."
+        },
+        {
+            "russian": "Приготовься",
+            "english": "Get ready"
+        },
+        {
+            "russian": "Реклама",
+            "english": "Advertisement"
+        },
+        {
+            "russian": "Собрано слов: ",
+            "english": "Words collected: "
+        },
+        {
+            "russian": "Энергия восстановится автоматически.",
+            "english": "Energy refills automatically."
+        },
+        {
+            "russian": "Не удалось завершить просмотр. Попробуйте позже.",
+            "english": "The video could not finish. Try again later."
+        },
+        {
+            "russian": "Кристалл",
+            "english": "Crystal"
+        },
+        {
+            "russian": "Самая длинная змейка",
+            "english": "Longest snake"
+        },
+        {
+            "russian": "Не удалось восстановить покупки. Попробуйте позже.",
+            "english": "Could not restore purchases. Please try again later."
+        },
+        {
+            "russian": " пройден",
+            "english": " complete"
+        },
+        {
+            "russian": "Тест рекламы",
+            "english": "Ad test"
+        },
+        {
+            "russian": "Рекорд классики",
+            "english": "Classic best"
+        },
+        {
+            "russian": "Реклама открыта…",
+            "english": "Video is playing…"
+        },
+        {
+            "russian": "Собирай мысли великих по словам",
+            "english": "Build famous quotes one word at a time"
+        },
+        {
+            "russian": "Дальше",
+            "english": "Next"
+        },
+        {
+            "russian": "Собери слова по порядку • 1 энергия",
+            "english": "Collect words in order • 1 energy"
+        },
+        {
+            "russian": "Лучший счёт: 0",
+            "english": "Best score: 0"
+        },
+        {
+            "russian": "Начать • 1 энергия",
+            "english": "Play • 1 energy"
+        },
+        {
+            "russian": "Нажми «Дальше» и выбери направление. В кампании из слов складывается цитата.",
+            "english": "Tap Next, then choose a direction. In the campaign, the words form a quote."
+        },
+        {
+            "russian": "Награда +5",
+            "english": "Reward +5"
+        }
+    ]
+}

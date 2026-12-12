@@ -1,0 +1,1444 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SnakeWords UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 0cb194e2c984809449e4907a642c6562, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2754600960
+    m_Localized: ' stars'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2783961088
+    m_Localized: Energy refilled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155392
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155393
+    m_Localized: 'Purchase test: choose an outcome.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155394
+    m_Localized: Hard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155395
+    m_Localized: Purchase saved. Thank you!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155396
+    m_Localized: Collect the letters in order
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155399
+    m_Localized: Confirm reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155400
+    m_Localized: No XP added
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155401
+    m_Localized: Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155402
+    m_Localized: 'Title: Beginner'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155403
+    m_Localized: Out of energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155404
+    m_Localized: 'Level '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155405
+    m_Localized: Test reward (Editor)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155406
+    m_Localized: Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155407
+    m_Localized: No video is available. Energy refills automatically.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155408
+    m_Localized: Word master
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155409
+    m_Localized: Dragon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155410
+    m_Localized: Glowing circuits, electric sparks and a digital board.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155411
+    m_Localized: Shop and styles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155412
+    m_Localized: 'Editor test: choose an outcome'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155413
+    m_Localized: Forest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155414
+    m_Localized: Classic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155415
+    m_Localized: Crisp paper folds, confetti and a rice paper board.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155416
+    m_Localized: Combo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155417
+    m_Localized: Payment error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155418
+    m_Localized: Make room for 2 energy first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155419
+    m_Localized: Playback error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155420
+    m_Localized: Purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155421
+    m_Localized: 'Test: the store returned an error.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155422
+    m_Localized: Paused
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155423
+    m_Localized: Purchase restored.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155424
+    m_Localized: "Ready \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155425
+    m_Localized: Your energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155426
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155427
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155428
+    m_Localized: WORDS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155429
+    m_Localized: 'CAT: first C, then A, then T.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155430
+    m_Localized: '
+
+      Score: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155431
+    m_Localized: "Play level \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155432
+    m_Localized: Difficulty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155433
+    m_Localized: 'Test: purchase cancelled.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155435
+    m_Localized: Wrong letter! Start the word again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155436
+    m_Localized: Unavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155437
+    m_Localized: A fresh look, the same fair game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155438
+    m_Localized: Once per game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155439
+    m_Localized: Daily tasks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155440
+    m_Localized: 'Best score: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155441
+    m_Localized: Timed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155442
+    m_Localized: Free season pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155443
+    m_Localized: Collect without mistakes to earn more points.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155444
+    m_Localized: Confirm purchase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155445
+    m_Localized: 'Refills reset in '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155446
+    m_Localized: Claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155447
+    m_Localized: 'Stars: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155448
+    m_Localized: Energy is full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155449
+    m_Localized: Mint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155450
+    m_Localized: Video cancelled. No energy was added.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155451
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155453
+    m_Localized: Video closed. No energy was added.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155455
+    m_Localized: Close test ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155456
+    m_Localized: blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155457
+    m_Localized: Forced ads removed. Reward videos are optional.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155458
+    m_Localized: Reward +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155459
+    m_Localized: "Permanent style \u2022 cosmetic only"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155460
+    m_Localized: Editor ad test is disabled in RewardedAdsConfig.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155461
+    m_Localized: Swipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155462
+    m_Localized: Glossy jelly, bubbles and a sea board of textured glass.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155463
+    m_Localized: Your snake can wait.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155464
+    m_Localized: Build the quote word by word
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155465
+    m_Localized: Small goals worth 30 XP each.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155466
+    m_Localized: '   |   Length: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155467
+    m_Localized: Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155468
+    m_Localized: blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155469
+    m_Localized: Quote campaign
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155470
+    m_Localized: Purchases are unavailable. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155471
+    m_Localized: Purchase test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155472
+    m_Localized: Walls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155473
+    m_Localized: No video available. You can play again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155474
+    m_Localized: Play again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155475
+    m_Localized: "No energy \u2022 No time limit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155476
+    m_Localized: 'Unlocks at '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155477
+    m_Localized: Level complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155479
+    m_Localized: Could not save the purchase. The store will retry when it reconnects.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155480
+    m_Localized: Map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155482
+    m_Localized: 'Test: purchases checked.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155483
+    m_Localized: Level completed with a continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155484
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155485
+    m_Localized: 'Unlocked at '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155487
+    m_Localized: "Watching video\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155488
+    m_Localized: +1 in 20:00
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155489
+    m_Localized: Clear gemstone facets, shards and icy tiles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155491
+    m_Localized: Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155493
+    m_Localized: 'Score: 0   |   Length: 4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155494
+    m_Localized: New tasks in 00:00:00
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155495
+    m_Localized: Word expert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155497
+    m_Localized: Level map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155498
+    m_Localized: " blocks   \u2022   "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155500
+    m_Localized: Could not open the purchase. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155501
+    m_Localized: '
+
+      Refills left today: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155502
+    m_Localized: CAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155504
+    m_Localized: Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155505
+    m_Localized: Free for everyone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155507
+    m_Localized: Select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155508
+    m_Localized: Campaign complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155509
+    m_Localized: Close without reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155510
+    m_Localized: Error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155511
+    m_Localized: 'Speed: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155512
+    m_Localized: Editor test mode. No real ad is shown.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155513
+    m_Localized: Continue received
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155514
+    m_Localized: Await confirmation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155515
+    m_Localized: Games played
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155516
+    m_Localized: "   \u2022   Word "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155517
+    m_Localized: Out of energy. Take a break or watch an ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155518
+    m_Localized: Sound, controls and game rules.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155519
+    m_Localized: 'Editor ad test: choose reward, cancel or error.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155520
+    m_Localized: "Waiting for Google Play\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155521
+    m_Localized: Open season pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155522
+    m_Localized: Daily limit reached
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155523
+    m_Localized: 'Words: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155524
+    m_Localized: +100 points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155525
+    m_Localized: Ad ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155526
+    m_Localized: Removes mandatory ads permanently. Rewarded videos remain optional.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155527
+    m_Localized: Could not connect to the store. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155528
+    m_Localized: Daily ad limit reached. It resets at midnight UTC.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155530
+    m_Localized: Editor store test. No real money is charged.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155531
+    m_Localized: Snake and board styles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155532
+    m_Localized: 'Words collected: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155533
+    m_Localized: Build a combo with words
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155534
+    m_Localized: Build famous people's quotes word by word.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155535
+    m_Localized: Your all-time records.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155536
+    m_Localized: Length
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155537
+    m_Localized: Complete 3 words
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155538
+    m_Localized: Grow with correct letters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155539
+    m_Localized: +2 energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155540
+    m_Localized: Complete the previous level first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155541
+    m_Localized: Build quotes in the campaign
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155542
+    m_Localized: Owned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155543
+    m_Localized: Got it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155545
+    m_Localized: Collected 0 / 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155547
+    m_Localized: Energy is full. Start a level!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155550
+    m_Localized: "Preparing video\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155551
+    m_Localized: New word. Your snake keeps growing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155552
+    m_Localized: Records
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155553
+    m_Localized: Let's collect more words.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155554
+    m_Localized: Video error. Your continue is still available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155555
+    m_Localized: Editor only. No real charge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155557
+    m_Localized: Next word of the quote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155558
+    m_Localized: Ads are not available yet. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155560
+    m_Localized: 'Score: 130
+
+      Snake length: 7'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155561
+    m_Localized: Wrap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155562
+    m_Localized: "Next level \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155564
+    m_Localized: Word complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155568
+    m_Localized: A continue is no longer available for this run.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155571
+    m_Localized: Keep going! Your score and letters are saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155572
+    m_Localized: You hit an obstacle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155573
+    m_Localized: Ads are not available yet. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155574
+    m_Localized: <  Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155575
+    m_Localized: 'Tier '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155576
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155578
+    m_Localized: Could not verify the purchase. It was not confirmed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155579
+    m_Localized: Collect 15 correct letters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155580
+    m_Localized: Great!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155581
+    m_Localized: The snake ran out of space.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155582
+    m_Localized: Metal plates, gears and a steel factory grid.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155584
+    m_Localized: Word collector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155586
+    m_Localized: Blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155587
+    m_Localized: Make room for +2 energy first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155588
+    m_Localized: 'Reward received: up to +5 energy.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155589
+    m_Localized: block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155590
+    m_Localized: Complete 1 level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155591
+    m_Localized: C A T
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155593
+    m_Localized: Game modes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155594
+    m_Localized: 'Score: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155595
+    m_Localized: 'Test: purchase awaiting approval. No reward granted yet.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155596
+    m_Localized: In progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15877830196846592
+    m_Localized: Styles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155598
+    m_Localized: Editor video test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155599
+    m_Localized: Editor ad test is disabled.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155600
+    m_Localized: " \u2022 yours to keep"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155601
+    m_Localized: Your score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155602
+    m_Localized: Soft scales, drifting leaves and a mossy stone path.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155603
+    m_Localized: Easy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155604
+    m_Localized: Wrong letters reset your combo without growing your tail.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155605
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155606
+    m_Localized: " days   \u2022   All rewards are free"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155607
+    m_Localized: Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083912
+    m_Localized: ' quotes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155609
+    m_Localized: Remove forced ads forever. Reward videos stay optional.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155610
+    m_Localized: 'Unlocks after level '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155611
+    m_Localized: 'Reward unavailable: energy is full or the daily limit is reached.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155612
+    m_Localized: Some purchases could not be saved or verified. Try restoring later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155613
+    m_Localized: Correct! Keep building the word
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155614
+    m_Localized: 'Words: 0   |   Length: 4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155615
+    m_Localized: Video unavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155616
+    m_Localized: Continue already used
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155617
+    m_Localized: Level complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155618
+    m_Localized: Closed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155619
+    m_Localized: Daily words
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155620
+    m_Localized: "Once per run \u2022 keep your score and letters"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155621
+    m_Localized: Level 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155622
+    m_Localized: 'New tasks in '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155623
+    m_Localized: 'New obstacles will appear on the board.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155624
+    m_Localized: Build each word one letter at a time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155625
+    m_Localized: Style purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155626
+    m_Localized: Restore purchases
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155627
+    m_Localized: Word catcher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155628
+    m_Localized: " stars \u2022 keep your stars"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155629
+    m_Localized: Cosmic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155630
+    m_Localized: 'Tiers '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155631
+    m_Localized: Copper armour, fiery sparks and volcanic basalt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155632
+    m_Localized: Play, earn XP and claim rewards.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083911
+    m_Localized: All letters are on the board. Collect them in order.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083910
+    m_Localized: "Next quote \u2022 level "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155635
+    m_Localized: New word. Avoid the obstacles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155636
+    m_Localized: 'Rules apply to free modes.
+
+      Campaign: wraparound edges and
+      hints on.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155637
+    m_Localized: 'Need '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155638
+    m_Localized: Time is up. Great practice!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155639
+    m_Localized: Selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155640
+    m_Localized: Word Snake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155641
+    m_Localized: 'Next season in: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155642
+    m_Localized: We'll continue after the ad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083909
+    m_Localized: Every letter is on the board
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155644
+    m_Localized: 'Next: +'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155645
+    m_Localized: '
+
+      Snake length: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155646
+    m_Localized: 'Title: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155648
+    m_Localized: Collect words in order. Mistakes keep your letters.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155649
+    m_Localized: No room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155652
+    m_Localized: "Continue \u2022 video"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155653
+    m_Localized: Best score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155654
+    m_Localized: You hit your tail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155655
+    m_Localized: ' points'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155656
+    m_Localized: Start playing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155657
+    m_Localized: Purchase saved. The store will retry confirmation when it reconnects.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083908
+    m_Localized: "Quotes \u2022 campaign"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155659
+    m_Localized: Words collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155660
+    m_Localized: Beginner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155661
+    m_Localized: This level is not available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155662
+    m_Localized: Swipe to turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155663
+    m_Localized: Levels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155664
+    m_Localized: Video closed. Your continue is still available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155665
+    m_Localized: 'Game
+
+      over'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155666
+    m_Localized: Could not refresh the store. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155667
+    m_Localized: Editor store test is disabled.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155668
+    m_Localized: 'Season: 30 days'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155669
+    m_Localized: ' cells/sec'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155670
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155671
+    m_Localized: A neon snake and a night board. Cosmetic only, with no gameplay
+      advantage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155672
+    m_Localized: Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155673
+    m_Localized: 'Current score: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155674
+    m_Localized: "Watching ad\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155675
+    m_Localized: 'Test: purchase confirmed.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155676
+    m_Localized: Could not open video. Your continue is still available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155677
+    m_Localized: 'Stars: 3 / 3'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155679
+    m_Localized: Claimed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155681
+    m_Localized: "Completed \u2022 Stars "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155682
+    m_Localized: "Swipe to turn   \u2022   WASD / arrow keys"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155683
+    m_Localized: <  Main menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155684
+    m_Localized: Main menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155685
+    m_Localized: "Checking purchases\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155686
+    m_Localized: " words   \u2022   "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155687
+    m_Localized: "Once per game \u2022 keep your score and letters"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155688
+    m_Localized: Ad error. No energy was added.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155689
+    m_Localized: Every letter is a fresh chance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155690
+    m_Localized: Robot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155691
+    m_Localized: Reward claimed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155692
+    m_Localized: How to play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155693
+    m_Localized: " levels \u2022 1 energy per try"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155694
+    m_Localized: "Watch video \u2022 +"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155695
+    m_Localized: ' energy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155696
+    m_Localized: Energy is already full.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155697
+    m_Localized: Editor test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155698
+    m_Localized: Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155699
+    m_Localized: Remove ads
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155700
+    m_Localized: "Replay \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155701
+    m_Localized: Editor test. Choose a playback outcome.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155702
+    m_Localized: Reward added. Ready to play!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155703
+    m_Localized: Editor interstitial ad test.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155704
+    m_Localized: "   \u2022   Progress saved"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155706
+    m_Localized: " completed   \u2022   Stars "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155707
+    m_Localized: Could not open the ad. No energy was added.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155708
+    m_Localized: Stardust, a flowing silhouette and galactic tiles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155711
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155712
+    m_Localized: Finish the video to receive your reward.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155713
+    m_Localized: 'Editor ad test: choose the outcome manually.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155714
+    m_Localized: Wrong letter. Your collected letters are kept
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083907
+    m_Localized: Classic and the quote campaign
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155717
+    m_Localized: Video is unavailable. You can start again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155718
+    m_Localized: Board edges
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155719
+    m_Localized: 'Letters '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155720
+    m_Localized: "\nUsed continue \u2022 up to 2 stars"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155721
+    m_Localized: You hit a wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155723
+    m_Localized: '+1 in '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155724
+    m_Localized: Board full! Your snake filled the board.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155725
+    m_Localized: Get ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083906
+    m_Localized: Avoid decoys and your tail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155729
+    m_Localized: Advertisement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155730
+    m_Localized: 'Words collected: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155731
+    m_Localized: Energy refills automatically.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155732
+    m_Localized: The video could not finish. Try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15877830226206720
+    m_Localized: Steer with arrows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155734
+    m_Localized: Crystal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155735
+    m_Localized: Longest snake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15877830230401026
+    m_Localized: Arrows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15877830230401025
+    m_Localized: Out of energy. It refills over time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155738
+    m_Localized: Could not restore purchases. Please try again later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155739
+    m_Localized: ' complete'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155740
+    m_Localized: Ad test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018777083904
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155742
+    m_Localized: "Video is playing\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155743
+    m_Localized: Build famous quotes one word at a time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155744
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155745
+    m_Localized: "Collect words in order \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155746
+    m_Localized: 'Best score: 0'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155747
+    m_Localized: "Play \u2022 1 energy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 309018743529472
+    m_Localized: The next letter glows. Collect the others in order.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15877830230401024
+    m_Localized: Tap the arrows below. Swipe is in Settings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2788155750
+    m_Localized: Reward +5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16612478124285952
+    m_Localized: Press an arrow to start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16612478162034688
+    m_Localized: Press an arrow to start. Switch to swipes in Settings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16612478162034689
+    m_Localized: Swipe on the board to start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16621770386694144
+    m_Localized: Back to main menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16628122215505920
+    m_Localized: Start with an arrow or swipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16628122244866048
+    m_Localized: Hold an arrow to speed up. With swipes, keep a finger on the board.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16635668888281088
+    m_Localized: Press an arrow to continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16635668896669696
+    m_Localized: Swipe on the board to continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297327910912
+    m_Localized: "Hold to speed up   \u2022   Arrow keys / WASD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465344
+    m_Localized: Game over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465345
+    m_Localized: Swipe in the direction you want to move. Keep a finger on the board
+      to speed up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465346
+    m_Localized: Avoid your tail and blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465347
+    m_Localized: Press an arrow to turn. Hold it to speed up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465348
+    m_Localized: Hold your finger down to speed up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465349
+    m_Localized: Continue to the next word
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465350
+    m_Localized: Start with a swipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465352
+    m_Localized: Collect letters in order
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465354
+    m_Localized: Start with an arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465355
+    m_Localized: Correct letters grow your snake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465356
+    m_Localized: Audio and vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465357
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465359
+    m_Localized: Game rules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16640297361465360
+    m_Localized: Tap Next, then choose a direction. In the campaign, the words form
+      a quote.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014790541312
+    m_Localized: Each correct letter earns 10 points. Complete words without mistakes
+      to grow your bonus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901440
+    m_Localized: Hitting your body or a block ends the run. With Wrap on, opposite
+      edges connect.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901441
+    m_Localized: For CAT, collect C, A, then T. In the campaign and on Easy, the
+      next letter glows.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901443
+    m_Localized: "Achievements"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901447
+    m_Localized: "Classic best"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901448
+    m_Localized: "Collect your first word"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901449
+    m_Localized: "Complete your first quote"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901450
+    m_Localized: "Earn 3 stars on a level"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16642014819901451
+    m_Localized: "Completed"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,44 @@
+name: Repository hygiene
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check the Unity project and local configuration
+        shell: bash
+        run: |
+          set -eu
+          if [ -n "$(git ls-files --cached --ignored --exclude-standard)" ]; then
+            echo 'Remove ignored files from the index.'
+            git ls-files --cached --ignored --exclude-standard
+            exit 1
+          fi
+
+          for file in Library/cache Logs/Editor.log Reports/test.xml Builds/game.aab \
+            .env .agents/config .codex/config.toml AGENTS.md Assets/google-services.json \
+            Assets/google-services.json.meta Assets/upload.jks Assets/upload.keystore \
+            Assets/AddressableAssetsData/Android/addressables_content_state.bin; do
+            git check-ignore --no-index -q -- "$file" || { echo "Missing ignore rule for $file"; exit 1; }
+          done
+
+          git ls-files --error-unmatch -- Packages/manifest.json Packages/packages-lock.json \
+            ProjectSettings/ProjectSettings.asset ProjectSettings/ProjectVersion.txt \
+            Assets/Scenes/Boot.unity Assets/Scenes/MainMenu.unity Assets/Scenes/Game.unity >/dev/null
+          if git grep --cached -qE '^[[:space:]]*((AndroidKeystoreName|AndroidKeyaliasName|googlePlayPublicKey|appKey|rewardedAdUnitId|interstitialAdUnitId):[[:blank:]]*[^[:space:]]|androidUseCustomKeystore: 1)' \
+            -- ProjectSettings/ProjectSettings.asset Assets/Resources/*.asset; then
+            echo 'Remove local signing, purchase or advertising configuration.'
+            exit 1
+          fi

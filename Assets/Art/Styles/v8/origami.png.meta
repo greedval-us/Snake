@@ -1,0 +1,392 @@
+fileFormatVersion: 2
+guid: b0b2e9ccc5d6e324ea4a530cb35b03cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4880777382725269953
+    second: origami_0
+  - first:
+      213: 6442728763078419543
+    second: origami_1
+  - first:
+      213: 3164882314019899097
+    second: origami_2
+  - first:
+      213: 1600367209970934513
+    second: origami_3
+  - first:
+      213: 6844247950363421721
+    second: origami_4
+  - first:
+      213: 8220994111661742700
+    second: origami_5
+  - first:
+      213: 1712844437291180759
+    second: origami_6
+  - first:
+      213: 5630194643826892201
+    second: origami_7
+  - first:
+      213: 4319643070766590728
+    second: origami_8
+  - first:
+      213: -2462228181748600288
+    second: origami_9
+  - first:
+      213: 6639478721384301249
+    second: origami_10
+  - first:
+      213: -1120979417515618670
+    second: origami_11
+  - first:
+      213: 236176119306206222
+    second: origami_12
+  - first:
+      213: 5309660349678686746
+    second: origami_13
+  - first:
+      213: 7581948763024495195
+    second: origami_14
+  - first:
+      213: 3082349961045592286
+    second: origami_15
+  - first:
+      213: 3573712814484632893
+    second: origami_16
+  - first:
+      213: 2745999745799636918
+    second: origami_17
+  - first:
+      213: -8182734514320517035
+    second: origami_18
+  - first:
+      213: -8055208142750957872
+    second: origami_19
+  - first:
+      213: 428453409734098103
+    second: origami_20
+  - first:
+      213: -5961910640981808382
+    second: origami_21
+  - first:
+      213: 8370661266405312941
+    second: origami_22
+  - first:
+      213: 8980698764722127155
+    second: origami_23
+  - first:
+      213: 53778682914384188
+    second: origami_24
+  - first:
+      213: 6700333760843200468
+    second: origami_25
+  - first:
+      213: 6739652889983915004
+    second: origami_26
+  - first:
+      213: -6441518125797518271
+    second: origami_27
+  - first:
+      213: -712860858417828152
+    second: origami_28
+  - first:
+      213: -1215494896823537233
+    second: origami_29
+  - first:
+      213: 2816345239147741707
+    second: origami_30
+  - first:
+      213: 8920002287411121437
+    second: origami_31
+  - first:
+      213: -869346557255108820
+    second: origami_32
+  - first:
+      213: 6829932701912075615
+    second: origami_33
+  - first:
+      213: 4826812617601432644
+    second: origami_34
+  - first:
+      213: 6800577977316100447
+    second: origami_35
+  - first:
+      213: -907139996710283669
+    second: origami_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Head
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161b8030f5f3c6d47a3a5c2061af5f06
+      internalID: 1670815199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc587a7ebf705e40bd4d8b7d61cbb66
+      internalID: 1226492340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Preview
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6eb7014078628a44865529699282b49
+      internalID: 620728756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01394b5c8661d1f4088634ff92ea62c4
+      internalID: 1597046481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obstacle
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991c044c103c1034da20ec046169f0f6
+      internalID: 1339357843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Particle
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ca4ac4c9eab904d97cbd81e283dd79
+      internalID: -1673138635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a505354740541504daa501fbdf62f48b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Body: 1226492340
+      Floor: 1597046481
+      Head: 1670815199
+      Obstacle: 1339357843
+      Particle: -1673138635
+      Preview: 620728756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

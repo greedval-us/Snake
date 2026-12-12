@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32ab5ed19b07a3a4d832c13719664855, type: 3}
+  m_Name: sunset
+  m_EditorClassIdentifier: SnakeWords.Runtime::SnakeWords.CosmeticArt
+  atlas: {fileID: 2800000, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  head: {fileID: 703346353, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  body: {fileID: -508934841, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  preview: {fileID: 500885970, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  floor: {fileID: 2121371763, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  obstacle: {fileID: -378251978, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  particle: {fileID: 426538902, guid: 4e992dd4f327d1248aa85f447565b0c6, type: 3}
+  bodyTextureRect:
+    serializedVersion: 2
+    x: 0.41979167
+    y: 0.6665039
+    width: 0.16171876
+    height: 0.14453125
+  headNeck: {x: -0.35058594, y: -0.0068359375}
+  headScale: {x: 1.0842353, y: 2.1887023}

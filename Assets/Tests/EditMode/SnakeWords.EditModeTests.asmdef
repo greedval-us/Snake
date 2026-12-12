@@ -1,0 +1,8 @@
+{
+  "name": "SnakeWords.EditModeTests",
+  "rootNamespace": "SnakeWords.Tests",
+  "references": ["SnakeWords.Runtime", "Unity.TextMeshPro", "Unity.Localization", "UnityEngine.UI", "Unity.ResourceManager"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

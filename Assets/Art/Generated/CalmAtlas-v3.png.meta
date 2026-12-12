@@ -1,0 +1,473 @@
+fileFormatVersion: 2
+guid: 6bd67bcf257ef06438624589636237e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5879490970218053727
+    second: CalmAtlas-v3_0
+  - first:
+      213: 4545361892688994016
+    second: CalmAtlas-v3_1
+  - first:
+      213: 5241212764681829946
+    second: CalmAtlas-v3_2
+  - first:
+      213: 7390446746911919119
+    second: CalmAtlas-v3_3
+  - first:
+      213: -2986173636778994698
+    second: CalmAtlas-v3_4
+  - first:
+      213: 4931612220756652356
+    second: CalmAtlas-v3_5
+  - first:
+      213: -2705196647938408950
+    second: CalmAtlas-v3_6
+  - first:
+      213: -9039857815379707683
+    second: CalmAtlas-v3_7
+  - first:
+      213: -3108425127832861329
+    second: CalmAtlas-v3_8
+  - first:
+      213: -4001570119733744838
+    second: CalmAtlas-v3_9
+  - first:
+      213: -1491465348794378740
+    second: CalmAtlas-v3_10
+  - first:
+      213: 307015522068714986
+    second: CalmAtlas-v3_11
+  - first:
+      213: 4918796948799509361
+    second: CalmAtlas-v3_12
+  - first:
+      213: -29347456048225302
+    second: CalmAtlas-v3_13
+  - first:
+      213: -5722477137079696878
+    second: CalmAtlas-v3_14
+  - first:
+      213: -5414345296209427554
+    second: CalmAtlas-v3_15
+  - first:
+      213: 1464127007855038905
+    second: CalmAtlas-v3_16
+  - first:
+      213: -79891652282094175
+    second: CalmAtlas-v3_17
+  - first:
+      213: -5094387373476138274
+    second: CalmAtlas-v3_18
+  - first:
+      213: 9051556177967973059
+    second: CalmAtlas-v3_19
+  - first:
+      213: 1950977232619290263
+    second: CalmAtlas-v3_20
+  - first:
+      213: -7028415773306841115
+    second: CalmAtlas-v3_21
+  - first:
+      213: -5223480798768172832
+    second: CalmAtlas-v3_22
+  - first:
+      213: 4155869224508148936
+    second: CalmAtlas-v3_23
+  - first:
+      213: 3611512013503974753
+    second: CalmAtlas-v3_24
+  - first:
+      213: -5532779371977044423
+    second: CalmAtlas-v3_25
+  - first:
+      213: 3560488878568254434
+    second: CalmAtlas-v3_26
+  - first:
+      213: -6594743486274231819
+    second: CalmAtlas-v3_27
+  - first:
+      213: 8562548102043698041
+    second: CalmAtlas-v3_28
+  - first:
+      213: 8032833804757879071
+    second: CalmAtlas-v3_29
+  - first:
+      213: 4359618941876454557
+    second: CalmAtlas-v3_30
+  - first:
+      213: 5696930448777858001
+    second: CalmAtlas-v3_31
+  - first:
+      213: -5707441082301365397
+    second: CalmAtlas-v3_32
+  - first:
+      213: -5447524799665143741
+    second: CalmAtlas-v3_33
+  - first:
+      213: 755487331158012836
+    second: CalmAtlas-v3_34
+  - first:
+      213: -358164097589052159
+    second: CalmAtlas-v3_35
+  - first:
+      213: -2461908589221366111
+    second: CalmAtlas-v3_36
+  - first:
+      213: 9170498036093620404
+    second: CalmAtlas-v3_37
+  - first:
+      213: -8227750147912179439
+    second: CalmAtlas-v3_38
+  - first:
+      213: -4015109957687891408
+    second: CalmAtlas-v3_39
+  - first:
+      213: -90034715577050914
+    second: CalmAtlas-v3_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 418
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SnakeHead
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a74038635c99f4cbc263115a65768a
+      internalID: -1364728173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeBody
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08923be8d0c0414fbe78738631beff3
+      internalID: -413451869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeCorner
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b66758231b171c43bd0f6b7ec04d718
+      internalID: -959781840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeTail
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06c256cef0481f94598cf12764cb0f1f
+      internalID: 327878136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCorrect
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a68f974f5a3594e8ea124073dcff17
+      internalID: -553405201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterDecoy
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1403997f78200e4c9187b28dfa11465
+      internalID: -396529763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obstacle
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746b3e3bdd7c6d247ba80e3eb4c42218
+      internalID: -351409490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0797018c017300a4d8be0daf76708667
+      internalID: -68234962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Panel
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 108.67999, y: 108.67999, z: 108.67999, w: 108.67999}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e78d504e1f6ced4baaebc11a78663ed
+      internalID: -435945746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 724ca006aae6da04fb86e5d0ce398637
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Floor: -68234962
+      LetterCorrect: -553405201
+      LetterDecoy: -396529763
+      Obstacle: -351409490
+      Panel: -435945746
+      SnakeBody: -413451869
+      SnakeCorner: -959781840
+      SnakeHead: -1364728173
+      SnakeTail: 327878136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

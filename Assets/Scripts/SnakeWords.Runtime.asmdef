@@ -1,0 +1,6 @@
+{
+  "name": "SnakeWords.Runtime",
+  "rootNamespace": "SnakeWords",
+  "references": ["Unity.TextMeshPro", "Unity.InputSystem", "UnityEngine.UI", "Unity.Localization", "Unity.ResourceManager"],
+  "autoReferenced": true
+}

@@ -1,0 +1,16 @@
+{
+    "name": "SnakeWords.Editor",
+    "rootNamespace": "SnakeWords.Editor",
+    "references": [
+        "SnakeWords.Runtime",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.2D.Sprite.Editor",
+        "Unity.Localization.Editor",
+        "Unity.Localization",
+        "Unity.Addressables.Editor"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

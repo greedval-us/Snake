@@ -1,0 +1,485 @@
+fileFormatVersion: 2
+guid: a99724b5a7b2f9c43bb664fa7ed4d88f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4592314310426945102
+    second: cosmic_0
+  - first:
+      213: 2598640594381164493
+    second: cosmic_1
+  - first:
+      213: -4517847243893192131
+    second: cosmic_2
+  - first:
+      213: 1980285195522596026
+    second: cosmic_3
+  - first:
+      213: 1927676501590558755
+    second: cosmic_4
+  - first:
+      213: 8445614907911470637
+    second: cosmic_5
+  - first:
+      213: 6547917596686017394
+    second: cosmic_6
+  - first:
+      213: 7745186827867409580
+    second: cosmic_7
+  - first:
+      213: 2138026180158843871
+    second: cosmic_8
+  - first:
+      213: 6537409813054941571
+    second: cosmic_9
+  - first:
+      213: 4416254798083291182
+    second: cosmic_10
+  - first:
+      213: -4674545868693662729
+    second: cosmic_11
+  - first:
+      213: -6806975756054954650
+    second: cosmic_12
+  - first:
+      213: -1389753906234119659
+    second: cosmic_13
+  - first:
+      213: 3280657959322885852
+    second: cosmic_14
+  - first:
+      213: 6866559053784641240
+    second: cosmic_15
+  - first:
+      213: 6834508239754321387
+    second: cosmic_16
+  - first:
+      213: -882385974775253560
+    second: cosmic_17
+  - first:
+      213: -5820410740873228587
+    second: cosmic_18
+  - first:
+      213: -1821494131115494915
+    second: cosmic_19
+  - first:
+      213: 3934300258497812432
+    second: cosmic_20
+  - first:
+      213: 1100497202245736229
+    second: cosmic_21
+  - first:
+      213: 1255477539112526177
+    second: cosmic_22
+  - first:
+      213: -6886004564474619088
+    second: cosmic_23
+  - first:
+      213: -4790337995616717708
+    second: cosmic_24
+  - first:
+      213: 2901478376269406175
+    second: cosmic_25
+  - first:
+      213: 5451448400117532133
+    second: cosmic_26
+  - first:
+      213: -5582319718342343423
+    second: cosmic_27
+  - first:
+      213: 3582191681522619469
+    second: cosmic_28
+  - first:
+      213: 2174623597712247047
+    second: cosmic_29
+  - first:
+      213: -1047740865345193639
+    second: cosmic_30
+  - first:
+      213: 7313161805947611283
+    second: cosmic_31
+  - first:
+      213: -5733646681671433334
+    second: cosmic_32
+  - first:
+      213: 3637951620665864114
+    second: cosmic_33
+  - first:
+      213: -8675456513044260575
+    second: cosmic_34
+  - first:
+      213: 2769975190150223423
+    second: cosmic_35
+  - first:
+      213: -6951413091329255000
+    second: cosmic_36
+  - first:
+      213: 7680246258521910952
+    second: cosmic_37
+  - first:
+      213: -7562176254792828599
+    second: cosmic_38
+  - first:
+      213: 7947092188715595154
+    second: cosmic_39
+  - first:
+      213: -6710346379817687901
+    second: cosmic_40
+  - first:
+      213: 7057124354630087747
+    second: cosmic_41
+  - first:
+      213: -4595792259865669863
+    second: cosmic_42
+  - first:
+      213: 3700948817398485186
+    second: cosmic_43
+  - first:
+      213: -2124396504950756446
+    second: cosmic_44
+  - first:
+      213: 4537312423229648917
+    second: cosmic_45
+  - first:
+      213: -6368136684944280705
+    second: cosmic_46
+  - first:
+      213: 6823042452999138282
+    second: cosmic_47
+  - first:
+      213: 7697351605531196335
+    second: cosmic_48
+  - first:
+      213: -6611773862217020938
+    second: cosmic_49
+  - first:
+      213: 3702105750043697531
+    second: cosmic_50
+  - first:
+      213: 6689659176820973519
+    second: cosmic_51
+  - first:
+      213: -8100923730063979200
+    second: cosmic_52
+  - first:
+      213: 4931605697310537551
+    second: cosmic_53
+  - first:
+      213: -2466077443889594877
+    second: cosmic_54
+  - first:
+      213: -1329793880155094897
+    second: cosmic_55
+  - first:
+      213: 6871008919577985131
+    second: cosmic_56
+  - first:
+      213: 7100805512201985171
+    second: cosmic_57
+  - first:
+      213: 3645701096546450791
+    second: cosmic_58
+  - first:
+      213: -8142381016973441474
+    second: cosmic_59
+  - first:
+      213: -3364588109090949093
+    second: cosmic_60
+  - first:
+      213: -9013404832084993007
+    second: cosmic_61
+  - first:
+      213: -8777250002692391528
+    second: cosmic_62
+  - first:
+      213: 4097609920463482267
+    second: cosmic_63
+  - first:
+      213: 5993998892611007596
+    second: cosmic_64
+  - first:
+      213: 3931281291050342363
+    second: cosmic_65
+  - first:
+      213: 6149719948847316533
+    second: cosmic_66
+  - first:
+      213: 2921079304319351904
+    second: cosmic_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Head
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc0e9902f1682e418b3e1a75baaebef
+      internalID: 1491839347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92875177ab706e443ba880ab066e31bc
+      internalID: 507297904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Preview
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e6f427ed8d70c429df50fc67e5dfb5
+      internalID: -1969692428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Floor
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327d316b5de270b468808cc0d47c5a08
+      internalID: 957575601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obstacle
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfaf928821177d4f9e879b5961f9d2c
+      internalID: 686213933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Particle
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ba486464e1c754898f9221a6eb5f56
+      internalID: -1198159137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: db471131a3333234bbeb4427232b5a45
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Body: 507297904
+      Floor: 957575601
+      Head: 1491839347
+      Obstacle: 686213933
+      Particle: -1198159137
+      Preview: -1969692428
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

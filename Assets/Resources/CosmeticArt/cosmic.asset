@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32ab5ed19b07a3a4d832c13719664855, type: 3}
+  m_Name: cosmic
+  m_EditorClassIdentifier: SnakeWords.Runtime::SnakeWords.CosmeticArt
+  atlas: {fileID: 2800000, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  head: {fileID: 1491839347, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  body: {fileID: 507297904, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  preview: {fileID: -1969692428, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  floor: {fileID: 957575601, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  obstacle: {fileID: 686213933, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  particle: {fileID: -1198159137, guid: a99724b5a7b2f9c43bb664fa7ed4d88f, type: 3}
+  bodyTextureRect:
+    serializedVersion: 2
+    x: 0.4046875
+    y: 0.67041016
+    width: 0.19062504
+    height: 0.14355469
+  headNeck: {x: -0.36816406, y: -0.0146484375}
+  headScale: {x: 1.1636363, y: 2.005035}

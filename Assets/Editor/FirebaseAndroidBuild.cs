@@ -1,0 +1,27 @@
+#if UNITY_ANDROID
+using System.IO;
+using UnityEditor.Android;
+using UnityEditor.Build;
+using UnityEngine;
+
+namespace SnakeWords.Editor
+{
+    public sealed class FirebaseAndroidBuild : AndroidProjectFilesModifier
+    {
+        public override AndroidProjectFilesModifierContext Setup()
+        {
+            string config = Path.Combine(Application.dataPath, "google-services.json");
+            if (!File.Exists(config))
+                throw new BuildFailedException("Add the Firebase Android configuration for com.alexgreed.snakewords to Assets/google-services.json.");
+
+            // Declare the input so incremental builds also pick up a changed Firebase project.
+            // The Google Services Gradle plugin selects and validates the launcher package's client.
+            var context = new AndroidProjectFilesModifierContext();
+            context.AddFileToCopy(config, "launcher/google-services.json");
+            return context;
+        }
+
+        public override void OnModifyAndroidProjectFiles(AndroidProjectFiles projectFiles) {}
+    }
+}
+#endif
