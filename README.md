@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://greedval-us.github.io/Snake/">Страница игры</a> ·
   <a href="#первая-партия">Первая партия</a> ·
   <a href="#запуск-в-unity">Запуск в Unity</a> ·
   <a href="#сборка-для-android">Сборка для Android</a> ·
@@ -85,5 +86,6 @@
 | Слова и переводы | [Словари](Assets/Data/Words), [правила сбора](Assets/Scripts/Words/WordManager.cs) и [локализация](Assets/Localization) |
 | Уровни и награды | [Каталог цитат](Assets/Scripts/Progression/CampaignCatalog.cs) и [прогресс](Assets/Scripts/Progression/ProgressionService.cs) |
 
-[Страницу игры с разбором хода](docs/index.html) можно открыть локально в браузере.
+На [странице игры](https://greedval-us.github.io/Snake/#classic) нажми **«Показать путь»**,
+чтобы увидеть маршрут на поле. Локально открой [docs/index.html](docs/index.html) в браузере.
 Для работы с кодом действуют [общие правила Git](https://github.com/greedval-us/.github/blob/main/CONTRIBUTING.md).
