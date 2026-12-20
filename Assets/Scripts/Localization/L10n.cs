@@ -8,7 +8,7 @@ using UnityEngine.Localization.Tables;
 
 namespace SnakeWords
 {
-    public enum GameLanguage { Russian, English }
+    public enum GameLanguage { Russian, English, Spanish, Portuguese }
 
     /// <summary>Game text facade. Unity Localization.SelectedLocale is the only active language state.</summary>
     public static class L10n
@@ -27,6 +27,7 @@ namespace SnakeWords
         {
             get
             {
+                if (extra.HasValue) return extra.Value;
                 if (LocalizationSettings.HasSettings)
                 {
                     var selected = LocalizationSettings.SelectedLocaleAsync;
@@ -38,9 +39,24 @@ namespace SnakeWords
             }
         }
         public static bool IsEnglish => Language == GameLanguage.English;
-        public static GameLanguage PreferredLanguage => PlayerPrefs.HasKey(PreferenceKey)
-            ? (PlayerPrefs.GetString(PreferenceKey) == "ru" ? GameLanguage.Russian : GameLanguage.English)
-            : Application.isEditor || Application.systemLanguage == SystemLanguage.Russian ? GameLanguage.Russian : GameLanguage.English;
+        private static GameLanguage? extra;
+        public static GameLanguage PreferredLanguage
+        {
+            get
+            {
+                switch (PlayerPrefs.GetString(PreferenceKey,""))
+                {
+                    case "ru": return GameLanguage.Russian;
+                    case "es": return GameLanguage.Spanish;
+                    case "pt-BR": return GameLanguage.Portuguese;
+                    case "en": return GameLanguage.English;
+                }
+                if(Application.isEditor || Application.systemLanguage==SystemLanguage.Russian) return GameLanguage.Russian;
+                if(Application.systemLanguage==SystemLanguage.Spanish) return GameLanguage.Spanish;
+                if(Application.systemLanguage==SystemLanguage.Portuguese) return GameLanguage.Portuguese;
+                return GameLanguage.English;
+            }
+        }
 
         public static IEnumerator Initialize()
         {
@@ -48,6 +64,8 @@ namespace SnakeWords
             LocalizationSettings.SelectedLocaleChanged -= OnLocaleChanged;
             LocalizationSettings.SelectedLocaleChanged += OnLocaleChanged;
             yield return LocalizationSettings.InitializationOperation;
+            var language=PreferredLanguage;
+            extra=language==GameLanguage.Spanish || language==GameLanguage.Portuguese ? language : (GameLanguage?)null;
             var preferred = LocalizationSettings.AvailableLocales.GetLocale(PreferredLanguage == GameLanguage.Russian ? "ru" : "en");
             if (preferred != null) LocalizationSettings.SelectedLocale = preferred;
             foreach (var locale in LocalizationSettings.AvailableLocales.Locales)
@@ -60,16 +78,21 @@ namespace SnakeWords
         public static void SetLanguage(GameLanguage language)
         {
             string code = language == GameLanguage.Russian ? "ru" : "en";
-            PlayerPrefs.SetString(PreferenceKey, code);
+            extra=language==GameLanguage.Spanish || language==GameLanguage.Portuguese ? language : (GameLanguage?)null;
+            PlayerPrefs.SetString(PreferenceKey,language==GameLanguage.Spanish?"es":language==GameLanguage.Portuguese?"pt-BR":code);
             PlayerPrefs.Save();
             if (!LocalizationSettings.HasSettings) return;
             var locale = LocalizationSettings.AvailableLocales.GetLocale(code);
-            if (locale != null) LocalizationSettings.SelectedLocale = locale;
+            if (locale != null && LocalizationSettings.SelectedLocale != locale) LocalizationSettings.SelectedLocale = locale;
+            else OnLocaleChanged(locale);
         }
 
         public static string Tr(string russian, string english)
         {
             if (russian == null) return english ?? string.Empty;
+            if(extra.HasValue && english!=null)
+                return LatinText.Labels.TryGetValue(english,out var translated)
+                    ? translated[extra==GameLanguage.Spanish?0:1] : english;
             string key = Key(russian, english);
             string cacheKey = (IsEnglish ? "en_" : "ru_") + key;
             if (resolved.TryGetValue(cacheKey, out string value)) return value;
@@ -101,7 +124,11 @@ namespace SnakeWords
                     foreach (var entry in catalog.entries)
                     {
                         if (!string.IsNullOrEmpty(entry.russian)) sources.TryAdd(entry.russian, entry);
-                        if (!string.IsNullOrEmpty(entry.english)) sources.TryAdd(entry.english, entry);
+                        if (!string.IsNullOrEmpty(entry.english)) {
+                            sources.TryAdd(entry.english, entry);
+                            if(LatinText.Labels.TryGetValue(entry.english,out var localized))
+                                foreach(string translation in localized) sources.TryAdd(translation,entry);
+                        }
                     }
             }
             pair = null;
@@ -130,6 +157,7 @@ namespace SnakeWords
         {
             if (LocalizationSettings.HasSettings) LocalizationSettings.SelectedLocaleChanged -= OnLocaleChanged;
             ready = false;
+            extra=null;
             sources = null;
             resolved.Clear();
             Changed = null;

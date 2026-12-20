@@ -12,7 +12,9 @@ namespace SnakeWords
 
         public static IReadOnlyList<WordData> Load(GameLanguage language)
         {
-            string resource = language == GameLanguage.English ? "Words/words.en" : "Words/words.ru";
+            string resource = language == GameLanguage.Spanish ? "Words/words.es" :
+                language == GameLanguage.Portuguese ? "Words/words.pt" :
+                language == GameLanguage.English ? "Words/words.en" : "Words/words.ru";
             TextAsset asset = Resources.Load<TextAsset>(resource);
             if (asset == null)
                 throw new InvalidOperationException("Bundled word dictionary was not found: " + resource);
@@ -25,7 +27,7 @@ namespace SnakeWords
         public static WordDatabase CreateDatabase(GameLanguage language)
         {
             var database = ScriptableObject.CreateInstance<WordDatabase>();
-            database.name = language == GameLanguage.English ? "EnglishWords" : "RussianWords";
+            database.name = language.ToString()+"Words";
             database.SetEntries(Load(language), language);
             return database;
         }

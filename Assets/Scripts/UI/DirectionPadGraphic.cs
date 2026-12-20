@@ -49,12 +49,14 @@ namespace SnakeWords
 
             float radius = Mathf.Min(rect.width, rect.height) * .5f;
             Vector2 center = rect.center;
-            DrawDisc(mesh, center, radius, new Color32(47, 72, 86, 255));
+            DrawDisc(mesh, center, radius, new Color32(53, 104, 119, 255));
             DrawDisc(mesh, center, radius * .979f, new Color32(16, 30, 43, 255));
             DrawCross(mesh, center + Vector2.down * (radius * .028f), radius, new Color32(6, 16, 26, 255));
-            DrawCross(mesh, center, radius, new Color32(70, 98, 111, 255));
+            DrawCross(mesh, center, radius, new Color32(80, 132, 146, 255));
             DrawCross(mesh, center, radius * .969f, new Color32(36, 57, 72, 255));
-            DrawDisc(mesh, center, radius * .135f, new Color32(26, 43, 56, 255));
+            DrawDisc(mesh, center, radius * .135f, new Color32(16, 32, 46, 255));
+            DrawDisc(mesh, center, radius * .105f, new Color32(52, 83, 96, 255));
+            DrawDisc(mesh, center, radius * .046f, new Color32(104, 226, 200, 255));
         }
 
         private static void DrawDisc(VertexHelper mesh, Vector2 center, float radius, Color32 tint)
@@ -80,7 +82,11 @@ namespace SnakeWords
             {
                 var right = new Vector2(up.y, -up.x);
                 foreach (var point in Arm)
-                    mesh.AddVert(center + (right * point.x + up * point.y) * radius, tint, Vector2.zero);
+                    {
+                    var offset = right * point.x + up * point.y;
+                    var shade = Color32.Lerp(tint, new Color32(110, 178, 190, 255), Mathf.Max(0f, offset.y) * .22f);
+                    mesh.AddVert(center + offset * radius, shade, Vector2.zero);
+                }
                 up = right;
             }
             int count = 4 * Arm.Length;

@@ -19,6 +19,7 @@ namespace SnakeWords
         public int maxSnakeLength;
         public int wordsCompleted;
         public int gamesPlayed;
+        public List<SaveManager.CloudCount> cloudCounts = new List<SaveManager.CloudCount>();
         public bool soundEnabled = true;
         public bool musicEnabled = true;
         public bool vibrationEnabled = true;

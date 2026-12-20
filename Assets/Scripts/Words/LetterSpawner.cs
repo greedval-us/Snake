@@ -9,7 +9,7 @@ namespace SnakeWords
         private const string RussianAlphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ";
         private const string EnglishAlphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
         private readonly GameLanguage language;
-        private string Alphabet => language == GameLanguage.English ? EnglishAlphabet : RussianAlphabet;
+        private string Alphabet => language == GameLanguage.Russian ? RussianAlphabet : EnglishAlphabet;
         public GameLanguage Language => language;
         private readonly GridManager grid;
         private readonly System.Random rng;

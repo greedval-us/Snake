@@ -30,8 +30,8 @@ namespace SnakeWords
                 // A custom dictionary may omit a tier. Keep using its highest available length up to this tier.
                 if (minLength == maxLength && minLength > 3 && maxLength <= 8)
                     return SelectNext(minLength - 1, maxLength - 1);
-                SetWord(Language == GameLanguage.English ? "CAT" : "КОТ");
-                Category = Language == GameLanguage.English ? "Animals" : "Животные";
+                SetWord(Language == GameLanguage.English ? "CAT" : Language == GameLanguage.Russian ? "КОТ" : "SOL");
+                Category = Language == GameLanguage.English ? "Animals" : Language == GameLanguage.Russian ? "Животные" : "Sol";
                 return TargetWord;
             }
 

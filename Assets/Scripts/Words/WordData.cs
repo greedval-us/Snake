@@ -35,6 +35,8 @@ namespace SnakeWords
             {
                 case GameLanguage.Russian: return IsRussianLetter(letter);
                 case GameLanguage.English: return IsEnglishLetter(letter);
+                case GameLanguage.Spanish: return IsEnglishLetter(letter) || "ÁÉÍÓÚÜÑ".IndexOf(char.ToUpperInvariant(letter))>=0;
+                case GameLanguage.Portuguese: return IsEnglishLetter(letter) || "ÁÀÂÃÉÊÍÓÔÕÚÇÜ".IndexOf(char.ToUpperInvariant(letter))>=0;
                 default: return false;
             }
         }

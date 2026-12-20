@@ -99,15 +99,28 @@ namespace SnakeWords
             UIFactory.SetFontRange(value, 40, maximumValueSize);
         }
 
+        private GameManager recordsGame;
+
         public void Initialize(GameUI ui)
         {
             EnsureLocalRecords();
             ApplyLayout();
             back.onClick.AddListener(ui.CloseLocalScreen);
+#if UNITY_ANDROID
+            transform.Find("Subtitle").gameObject.SetActive(false);
+            var badges = UIFactory.Button("PlayAchievements", transform, L10n.Tr("Достижения", "Achievements"),
+                .08f, .798f, .488f, .862f, best.font, back.image.sprite, UIFactory.PanelColor, 35);
+            var boards = UIFactory.Button("PlayLeaderboards", transform, L10n.Tr("Лидеры", "Leaderboards"),
+                .512f, .798f, .92f, .862f, best.font, back.image.sprite, UIFactory.PanelColor, 35);
+            badges.onClick.AddListener(() => recordsGame?.SyncRecords(1));
+            boards.onClick.AddListener(() => recordsGame?.SyncRecords(2));
+#endif
         }
 
         public void Refresh(GameManager game)
         {
+            recordsGame = game;
+            game.SyncRecords();
             best.text = game.Settings.highScore.ToString();
             length.text = game.Settings.maxSnakeLength.ToString();
             words.text = game.Settings.wordsCompleted.ToString();

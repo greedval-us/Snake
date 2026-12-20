@@ -111,10 +111,15 @@ namespace SnakeWords
         {
             if (keycapShape == null) return;
             if (tile != null)
-                tile.color = requiredLetter ? (Color)new Color32(220, 167, 75, 255) : keycapBorder;
+                tile.color = requiredLetter ? (Color)new Color32(241, 154, 39, 255) : keycapBorder;
             if (face != null)
-                face.color = requiredLetter ? (Color)new Color32(255, 219, 143, 255) : keycapFace;
-            if (label != null) label.color = new Color32(20, 40, 63, 255);
+                face.color = requiredLetter ? (Color)new Color32(255, 220, 108, 255) : keycapFace;
+            if (label != null)
+            {
+                label.color = requiredLetter ? new Color32(69, 35, 5, 255) : new Color32(20, 40, 63, 255);
+                // Match the underline in the word prompt, even with color filters enabled.
+                label.fontStyle = requiredLetter ? FontStyles.Bold | FontStyles.Underline : FontStyles.Bold;
+            }
         }
 
         public void SetCell(char letter, Vector3 position, float cellSize, bool required)

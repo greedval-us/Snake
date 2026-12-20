@@ -26,6 +26,7 @@ namespace SnakeWords
         [SerializeField] private Image buttonsImage;
         [SerializeField] private Button russianLanguage;
         [SerializeField] private Button englishLanguage;
+        private Button spanishLanguage, portugueseLanguage;
 
         public void Build(TMP_FontAsset font, Sprite sprite)
         {
@@ -65,6 +66,15 @@ namespace SnakeWords
             walls.onClick.AddListener(() => { game.PlayButtonClick(); game.Settings.wrapWalls = !game.Settings.wrapWalls; game.UpdateSettings(); Refresh(game); });
             swipe.onClick.AddListener(() => { game.PlayButtonClick(); game.Settings.controlType = 0; game.UpdateSettings(); Refresh(game); });
             buttons.onClick.AddListener(() => { game.PlayButtonClick(); game.Settings.controlType = 1; game.UpdateSettings(); Refresh(game); });
+            spanishLanguage = UIFactory.Button("SpanishLanguage",transform,"Español",.51f,.111f,.705f,.181f,soundValue.font,back.image.sprite,UIFactory.PanelColor,32);
+            portugueseLanguage = UIFactory.Button("PortugueseLanguage",transform,"Português",.72f,.111f,.92f,.181f,soundValue.font,back.image.sprite,UIFactory.PanelColor,32);
+            var choices=new[]{russianLanguage,englishLanguage,spanishLanguage,portugueseLanguage};
+            for(int i=0;i<choices.Length;i++){
+                UIFactory.SetBounds(choices[i].transform,.055f+i*.226f,.111f,.269f+i*.226f,.181f);
+                UIFactory.SetFontRange(choices[i].GetComponentInChildren<TMP_Text>(),20,34);
+            }
+            spanishLanguage.onClick.AddListener(()=>{game.PlayButtonClick();L10n.SetLanguage(GameLanguage.Spanish);Refresh(game);});
+            portugueseLanguage.onClick.AddListener(()=>{game.PlayButtonClick();L10n.SetLanguage(GameLanguage.Portuguese);Refresh(game);});
             russianLanguage.onClick.AddListener(() => { game.PlayButtonClick(); L10n.SetLanguage(GameLanguage.Russian); Refresh(game); });
             englishLanguage.onClick.AddListener(() => { game.PlayButtonClick(); L10n.SetLanguage(GameLanguage.English); Refresh(game); });
             privacyPolicy.onClick.AddListener(() => { game.PlayButtonClick(); Application.OpenURL(PrivacyPolicyUrl); });
@@ -147,7 +157,9 @@ namespace SnakeWords
             bool useSwipe = game.Settings.controlType == 0;
             SetChoice(swipe, swipeImage, useSwipe);
             SetChoice(buttons, buttonsImage, !useSwipe);
-            SetChoice(russianLanguage, russianLanguage.image, !L10n.IsEnglish);
+            SetChoice(russianLanguage, russianLanguage.image, L10n.Language==GameLanguage.Russian);
+            if(spanishLanguage)SetChoice(spanishLanguage,spanishLanguage.image,L10n.Language==GameLanguage.Spanish);
+            if(portugueseLanguage)SetChoice(portugueseLanguage,portugueseLanguage.image,L10n.Language==GameLanguage.Portuguese);
             SetChoice(englishLanguage, englishLanguage.image, L10n.IsEnglish);
         }
 
