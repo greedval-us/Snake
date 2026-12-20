@@ -397,7 +397,7 @@ namespace SnakeWords.Editor
         {
             PlayerSettings.companyName = "AlexGreed";
             PlayerSettings.productName = "Змейка слов";
-            PlayerSettings.bundleVersion = "1.10.4";
+            PlayerSettings.bundleVersion = "1.11.0";
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.alexgreed.snakewords");
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
             PlayerSettings.allowedAutorotateToPortrait = true;
@@ -410,7 +410,7 @@ namespace SnakeWords.Editor
             PlayerSettings.Android.targetSdkVersion = (AndroidSdkVersions)36;
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
-            PlayerSettings.Android.bundleVersionCode = 16;
+            PlayerSettings.Android.bundleVersionCode = 17;
             PlayerSettings.runInBackground = false;
         }
 
@@ -446,6 +446,17 @@ namespace SnakeWords.Editor
             Debug.Log("Snake Words verification passed: " + words.Entries.Count + " words, 3 scenes, Cyrillic font, prefabs. Android Build Support: " + androidSupported);
         }
 
+        [MenuItem("Tools/Snake Words/Build Local Test APK")]
+        public static void BuildLocalTestAPK()
+        {
+            bool previousSigning = PlayerSettings.Android.useCustomKeystore;
+            try
+            {
+                PlayerSettings.Android.useCustomKeystore = false;
+                BuildAndroidPlayer("Builds/Android/SnakeWords-local-test.apk", appBundle: false);
+            }
+            finally { PlayerSettings.Android.useCustomKeystore = previousSigning; }
+        }
         [MenuItem("Tools/Snake Words/Build Android APK")]
         public static void BuildAndroidAPK()
         {
@@ -473,11 +484,16 @@ namespace SnakeWords.Editor
             Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
             var scenePaths = new string[SceneNames.Length];
             for (int i = 0; i < SceneNames.Length; i++) scenePaths[i] = "Assets/Scenes/" + SceneNames[i] + ".unity";
+            var priorLevel = UnityEditor.Android.UserBuildSettings.DebugSymbols.level;
+            var priorFormat = UnityEditor.Android.UserBuildSettings.DebugSymbols.format;
             bool previousExport = EditorUserBuildSettings.exportAsGoogleAndroidProject;
             bool previousBundle = EditorUserBuildSettings.buildAppBundle;
             try
             {
                 EditorUserBuildSettings.exportAsGoogleAndroidProject = false;
+                UnityEditor.Android.UserBuildSettings.DebugSymbols.level = Unity.Android.Types.DebugSymbolLevel.SymbolTable;
+                UnityEditor.Android.UserBuildSettings.DebugSymbols.format = Unity.Android.Types.DebugSymbolFormat.Zip;
+                if (appBundle) UnityEditor.Android.UserBuildSettings.DebugSymbols.format |= Unity.Android.Types.DebugSymbolFormat.IncludeInBundle;
                 EditorUserBuildSettings.buildAppBundle = appBundle;
                 BuildReport result = BuildPipeline.BuildPlayer(new BuildPlayerOptions
                 {
@@ -493,6 +509,8 @@ namespace SnakeWords.Editor
             finally
             {
                 EditorUserBuildSettings.exportAsGoogleAndroidProject = previousExport;
+                UnityEditor.Android.UserBuildSettings.DebugSymbols.level = priorLevel;
+                UnityEditor.Android.UserBuildSettings.DebugSymbols.format = priorFormat;
                 EditorUserBuildSettings.buildAppBundle = previousBundle;
             }
         }

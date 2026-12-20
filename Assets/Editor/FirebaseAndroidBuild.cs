@@ -18,6 +18,11 @@ namespace SnakeWords.Editor
             // The Google Services Gradle plugin selects and validates the launcher package's client.
             var context = new AndroidProjectFilesModifierContext();
             context.AddFileToCopy(config, "launcher/google-services.json");
+            var sources = Path.Combine(UnityEngine.Application.dataPath, "Editor");
+            context.AddFileToCopy(Path.Combine(sources, "GameApplication.java.txt"),
+                "launcher/src/main/java/com/asteriagroup/play/GameApplication.java");
+            context.AddFileToCopy(Path.Combine(sources, "PlayGames.xml"),
+                "launcher/src/main/res/values/asteria_games.xml");
             return context;
         }
 

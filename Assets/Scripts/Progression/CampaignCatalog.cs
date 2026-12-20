@@ -37,7 +37,7 @@ namespace SnakeWords
             if (language == GameLanguage.English)
                 collectibleText = collectibleText.Replace("'", "").Replace("’", "");
             MatchCollection matches = Regex.Matches(collectibleText,
-                language == GameLanguage.English ? "[A-Z]+" : "[А-ЯЁ]+");
+                language == GameLanguage.Russian ? "[А-ЯЁ]+" : "[A-ZÁÀÂÃÉÊÍÓÔÕÚÇÜÑ]+");
             var words = new string[matches.Count];
             int minimumLength = int.MaxValue;
             int maximumLength = 0;
@@ -64,6 +64,143 @@ namespace SnakeWords
         public const int TotalLevels = 60;
         private static readonly CampaignLevelDefinition[] RussianLevels = CreateRussianLevels();
         private static readonly CampaignLevelDefinition[] EnglishLevels = CreateEnglishLevels();
+        private static readonly CampaignLevelDefinition[] SpanishLevels = Translate(GameLanguage.Spanish,new string[] {
+            "¿Y quiénes son los jueces?",
+            "El ser humano es un misterio.",
+            "La razón no basta para entender a Rusia…",
+            "Vaska escucha y sigue comiendo.",
+            "La brevedad es hermana del talento.",
+            "Aprende a dominarte…",
+            "El cofre se abría sin más.",
+            "Los felices no miran el reloj.",
+            "El amor vence a toda edad…",
+            "¿Cómo puede hablar el corazón?",
+            "Un pensamiento dicho es mentira.",
+            "Blanca brilla una vela solitaria…",
+            "Pero el carro sigue ahí.",
+            "¡Amigos, qué hermoso es nuestro lazo!",
+            "¡Helada y sol, qué día tan bello!",
+            "¡Los Molchalin prosperan en el mundo!",
+            "Casas nuevas y viejos prejuicios.",
+            "¿Dónde se está mejor? Donde no estamos.",
+            "Sirvo con gusto, pero no adulo.",
+            "¿De qué se ríen? ¡De ustedes mismos!",
+            "Todo en una persona debe ser bello…",
+            "¡Feliz el que cree, el mundo le da calor!",
+            "Para el fuerte, el débil siempre tiene la culpa…",
+            "Quiero vivir para pensar y sufrir…",
+            "¿A qué ruso no le gusta ir deprisa?",
+            "Todas las familias felices se parecen…",
+            "Tu culpa es que tengo hambre.",
+            "Al inicio del otoño hay un breve instante mágico…",
+            "Puedes no ser poeta, pero debes ser ciudadano.",
+            "Sin sencillez, bondad y verdad no hay grandeza.",
+            "Nunca te avergüences de intentar.",
+            "No hacer esfuerzo es un mito.",
+            "Cada prueba fallida te acerca al éxito.",
+            "Acepta lo que no sabes y úsalo a tu favor.",
+            "Si no soy yo, ¿quién? Si no es ahora, ¿cuándo?",
+            "Has llegado muy lejos para rendirte.",
+            "Ama tu trabajo y a quienes te rodean.",
+            "Como podemos hacerlo, debemos hacerlo.",
+            "Tú eliges.",
+            "Trabaja duro, sé amable y pasarán cosas increíbles.",
+            "Y la vida es improvisación.",
+            "Buscar la justicia puede ser tarea diaria…",
+            "El fracaso no existe.",
+            "La excelencia es la respuesta más fuerte que puedes dar…",
+            "Debemos trabajar y no esperar.",
+            "Al actuar, vemos esperanza por todas partes.",
+            "Tu tiempo es limitado…",
+            "No dejes que la dificultad te detenga.",
+            "Solo tienes que empezar.",
+            "Halla el valor en el reto.",
+            "El trabajo duro crea el cambio.",
+            "No hace falta magia para cambiar el mundo…",
+            "Ahora debes darte ánimos…",
+            "Todo forma parte del viaje.",
+            "Aprende a vivir con la vergüenza.",
+            "La vida es más que la cancha.",
+            "Nunca te desanimes. Nunca te frenes.",
+            "El miedo nos frena.",
+            "Sin trampas, sin atajos, sin quejas.",
+            "Ahora es hora de dar el salto."
+        });
+        private static readonly CampaignLevelDefinition[] PortugueseLevels = Translate(GameLanguage.Portuguese,new string[] {
+            "E quem são os juízes?",
+            "O ser humano é um mistério.",
+            "A razão não basta para entender a Rússia…",
+            "Vaska ouve e continua comendo.",
+            "A brevidade é irmã do talento.",
+            "Aprenda a se controlar…",
+            "O baú se abria com facilidade.",
+            "Os felizes não olham o relógio.",
+            "Toda idade se rende ao amor…",
+            "Como pode o coração se expressar?",
+            "Um pensamento dito é mentira.",
+            "Brilha uma vela branca e solitária…",
+            "Mas a carroça continua ali.",
+            "Amigos, como é belo o nosso laço!",
+            "Geada e sol, que dia lindo!",
+            "Os Molchalin prosperam no mundo!",
+            "Casas novas e velhos preconceitos.",
+            "Onde é melhor? Onde não estamos.",
+            "Sirvo com prazer, mas não bajulo.",
+            "De quem vocês riem? De vocês mesmos!",
+            "Tudo numa pessoa deve ser belo…",
+            "Feliz quem crê, o mundo lhe dá calor!",
+            "Para o forte, o fraco sempre tem culpa…",
+            "Quero viver para pensar e sofrer…",
+            "Que russo não gosta de correr?",
+            "Todas as famílias felizes se parecem…",
+            "Sua culpa é a minha fome.",
+            "No início do outono há um breve tempo mágico…",
+            "Você pode não ser poeta, mas deve ser cidadão.",
+            "Sem simplicidade, bondade e verdade não há grandeza.",
+            "Nunca tenha vergonha de tentar.",
+            "Não fazer esforço é um mito.",
+            "Cada teste que falha é um passo rumo ao sucesso.",
+            "Aceite o que não sabe e use a seu favor.",
+            "Se não eu, quem? Se não agora, quando?",
+            "Você chegou longe demais para desistir.",
+            "Ame seu trabalho e as pessoas ao seu redor.",
+            "Se podemos fazer, temos que fazer.",
+            "A escolha é sua.",
+            "Trabalhe duro, seja gentil e coisas incríveis vão acontecer.",
+            "E a vida é improviso.",
+            "Buscar justiça pode ser uma tarefa diária…",
+            "O fracasso não existe.",
+            "A excelência é a resposta mais forte que você pode dar…",
+            "Devemos trabalhar e não esperar.",
+            "Quando agimos, há esperança em toda parte.",
+            "Seu tempo é limitado…",
+            "Não deixe a dificuldade parar você.",
+            "É só começar.",
+            "Ache coragem no desafio.",
+            "O trabalho duro gera a mudança.",
+            "Não precisamos de magia para mudar o mundo…",
+            "Agora você precisa torcer por si…",
+            "Tudo faz parte da jornada.",
+            "Aprenda a viver com a vergonha.",
+            "A vida é maior que a quadra.",
+            "Nunca desanime. Nunca se contenha.",
+            "O medo nos freia.",
+            "Sem trapaças, sem atalhos, sem queixas.",
+            "Agora é hora de dar o salto."
+        });
+
+        private static CampaignLevelDefinition[] Translate(GameLanguage language,string[] quotes)
+        {
+            var result=new CampaignLevelDefinition[TotalLevels];
+            for(int i=0;i<result.Length;i++){
+                var original=EnglishLevels[i];
+                result[i]=Level(i+1,quotes[i],original.QuoteAuthor,
+                    (language==GameLanguage.Spanish?"Traducción del juego":"Tradução do jogo"),
+                    original.QuoteSourceUrl,language);
+            }
+            return result;
+        }
+
 
         public static CampaignLevelDefinition Get(int id)
             => Get(id, L10n.Language);
@@ -71,6 +208,8 @@ namespace SnakeWords
         public static CampaignLevelDefinition Get(int id, GameLanguage language)
         {
             if (id < 1 || id > TotalLevels) throw new ArgumentOutOfRangeException(nameof(id));
+            if(language==GameLanguage.Spanish)return SpanishLevels[id-1];
+            if(language==GameLanguage.Portuguese)return PortugueseLevels[id-1];
             return language == GameLanguage.English ? EnglishLevels[id - 1] : RussianLevels[id - 1];
         }
 
@@ -209,6 +348,8 @@ namespace SnakeWords
                     "New Voices", "Stage and Screen", "A World of Ideas", "Make a Difference", "Find Your Path", "Beyond the Spotlight" }
                 : new[] { "Первые цитаты", "Мысли вслух", "Сила слова", "Слова и люди", "Великие строки", "Мастер цитат",
                     "Новые голоса", "Сцена и экран", "Мир идей", "Меняя мир", "Найти свой путь", "За светом софитов" };
+            if(language==GameLanguage.Spanish)chapters=new[]{"Primeras citas","Pensar en voz alta","Poder de la palabra","Palabras y personas","Grandes frases","Maestro de citas","Nuevas voces","Escena y pantalla","Mundo de ideas","Deja tu huella","Busca tu camino","Tras los focos"};
+            if(language==GameLanguage.Portuguese)chapters=new[]{"Primeiras frases","Pensar em voz alta","Poder da palavra","Palavras e pessoas","Grandes frases","Mestre das frases","Novas vozes","Palco e tela","Mundo de ideias","Faça a diferença","Seu caminho","Além das luzes"};
             float tickInterval = .38f - .13f * (Math.Min(29, id - 1) / 29f);
             int letterCount = 3 + Math.Min(3, (id + 2) / 8);
             int obstacleCount = id <= 30 ? 3 + (id - 1) / 2 : Math.Min(24, 17 + (id - 30) / 4);

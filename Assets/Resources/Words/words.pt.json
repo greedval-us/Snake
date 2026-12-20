@@ -1,0 +1,708 @@
+{
+  "entries": [
+    {
+      "word": "SOL",
+      "category": "Palavras"
+    },
+    {
+      "word": "MAR",
+      "category": "Palavras"
+    },
+    {
+      "word": "LUZ",
+      "category": "Palavras"
+    },
+    {
+      "word": "CÉU",
+      "category": "Palavras"
+    },
+    {
+      "word": "RIO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SAL",
+      "category": "Palavras"
+    },
+    {
+      "word": "MEL",
+      "category": "Palavras"
+    },
+    {
+      "word": "SUL",
+      "category": "Palavras"
+    },
+    {
+      "word": "COR",
+      "category": "Palavras"
+    },
+    {
+      "word": "GÁS",
+      "category": "Palavras"
+    },
+    {
+      "word": "PAZ",
+      "category": "Palavras"
+    },
+    {
+      "word": "FIM",
+      "category": "Palavras"
+    },
+    {
+      "word": "SOM",
+      "category": "Palavras"
+    },
+    {
+      "word": "LUA",
+      "category": "Palavras"
+    },
+    {
+      "word": "FLOR",
+      "category": "Palavras"
+    },
+    {
+      "word": "CASA",
+      "category": "Palavras"
+    },
+    {
+      "word": "SAPO",
+      "category": "Palavras"
+    },
+    {
+      "word": "MÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PATO",
+      "category": "Palavras"
+    },
+    {
+      "word": "GATO",
+      "category": "Palavras"
+    },
+    {
+      "word": "NUVEM",
+      "category": "Palavras"
+    },
+    {
+      "word": "BOLA",
+      "category": "Palavras"
+    },
+    {
+      "word": "BOCA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CAFÉ",
+      "category": "Palavras"
+    },
+    {
+      "word": "MESA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LOBO",
+      "category": "Palavras"
+    },
+    {
+      "word": "COPO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ÁRVORE",
+      "category": "Palavras"
+    },
+    {
+      "word": "BANCO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PRAIA",
+      "category": "Palavras"
+    },
+    {
+      "word": "FRUTA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PEDRA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LIVRO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CHAVE",
+      "category": "Palavras"
+    },
+    {
+      "word": "BARCO",
+      "category": "Palavras"
+    },
+    {
+      "word": "NOITE",
+      "category": "Palavras"
+    },
+    {
+      "word": "CAMPO",
+      "category": "Palavras"
+    },
+    {
+      "word": "TIGRE",
+      "category": "Palavras"
+    },
+    {
+      "word": "DENTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "GELO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SONHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "RATO",
+      "category": "Palavras"
+    },
+    {
+      "word": "VERDE",
+      "category": "Palavras"
+    },
+    {
+      "word": "MANGA",
+      "category": "Palavras"
+    },
+    {
+      "word": "BRISA",
+      "category": "Palavras"
+    },
+    {
+      "word": "AREIA",
+      "category": "Palavras"
+    },
+    {
+      "word": "JOGO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ÓCULOS",
+      "category": "Palavras"
+    },
+    {
+      "word": "NEVE",
+      "category": "Palavras"
+    },
+    {
+      "word": "MAPA",
+      "category": "Palavras"
+    },
+    {
+      "word": "FAROL",
+      "category": "Palavras"
+    },
+    {
+      "word": "PERA",
+      "category": "Palavras"
+    },
+    {
+      "word": "OURO",
+      "category": "Palavras"
+    },
+    {
+      "word": "AZUL",
+      "category": "Palavras"
+    },
+    {
+      "word": "ILHA",
+      "category": "Palavras"
+    },
+    {
+      "word": "ROSA",
+      "category": "Palavras"
+    },
+    {
+      "word": "FOLHA",
+      "category": "Palavras"
+    },
+    {
+      "word": "VELA",
+      "category": "Palavras"
+    },
+    {
+      "word": "SOPA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PINHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PELE",
+      "category": "Palavras"
+    },
+    {
+      "word": "TREM",
+      "category": "Palavras"
+    },
+    {
+      "word": "UVA",
+      "category": "Palavras"
+    },
+    {
+      "word": "REI",
+      "category": "Palavras"
+    },
+    {
+      "word": "VOZ",
+      "category": "Palavras"
+    },
+    {
+      "word": "TECIDO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PORTA",
+      "category": "Palavras"
+    },
+    {
+      "word": "BOSQUE",
+      "category": "Palavras"
+    },
+    {
+      "word": "CAMINHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "JARDIM",
+      "category": "Palavras"
+    },
+    {
+      "word": "COELHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "COZINHA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PIRATA",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESPELHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SAPATO",
+      "category": "Palavras"
+    },
+    {
+      "word": "MÚSICA",
+      "category": "Palavras"
+    },
+    {
+      "word": "SEMENTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "JANELA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CAVALO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CIDADE",
+      "category": "Palavras"
+    },
+    {
+      "word": "VISITA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PLANETA",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESTRELA",
+      "category": "Palavras"
+    },
+    {
+      "word": "MONTANHA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LARANJA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CORES",
+      "category": "Palavras"
+    },
+    {
+      "word": "PLANTA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PRESENTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "QUEIJO",
+      "category": "Palavras"
+    },
+    {
+      "word": "LÁPIS",
+      "category": "Palavras"
+    },
+    {
+      "word": "AMIGO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SELVA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PONTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "VENTO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PALAVRA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CADERNO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CAMISETA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CASTELO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ELEFANTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESTAÇÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "DESERTO",
+      "category": "Palavras"
+    },
+    {
+      "word": "AVENTURA",
+      "category": "Palavras"
+    },
+    {
+      "word": "VIOLÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "LÂMPADA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CASCATA",
+      "category": "Palavras"
+    },
+    {
+      "word": "VULCÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CHUVA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LEÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CORAÇÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "DOCE",
+      "category": "Palavras"
+    },
+    {
+      "word": "MOINHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "BALEIA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CEREJA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LAGARTO",
+      "category": "Palavras"
+    },
+    {
+      "word": "TESOURO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SINO",
+      "category": "Palavras"
+    },
+    {
+      "word": "GOLFINHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "SORRISO",
+      "category": "Palavras"
+    },
+    {
+      "word": "OUTONO",
+      "category": "Palavras"
+    },
+    {
+      "word": "TERRA",
+      "category": "Palavras"
+    },
+    {
+      "word": "INVERNO",
+      "category": "Palavras"
+    },
+    {
+      "word": "AMANHÃ",
+      "category": "Palavras"
+    },
+    {
+      "word": "PIRÂMIDE",
+      "category": "Palavras"
+    },
+    {
+      "word": "CHAPÉU",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESPAÇO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESQUINA",
+      "category": "Palavras"
+    },
+    {
+      "word": "ALIMENTO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CENOURA",
+      "category": "Palavras"
+    },
+    {
+      "word": "FORMIGA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CARACOL",
+      "category": "Palavras"
+    },
+    {
+      "word": "CÂMERA",
+      "category": "Palavras"
+    },
+    {
+      "word": "MAÇÃ",
+      "category": "Palavras"
+    },
+    {
+      "word": "MALA",
+      "category": "Palavras"
+    },
+    {
+      "word": "DRAGÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "TAMBOR",
+      "category": "Palavras"
+    },
+    {
+      "word": "MARTELO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PINTURA",
+      "category": "Palavras"
+    },
+    {
+      "word": "EXÉRCITO",
+      "category": "Palavras"
+    },
+    {
+      "word": "DIAMANTE",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESTRADA",
+      "category": "Palavras"
+    },
+    {
+      "word": "ARCO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PÁSSARO",
+      "category": "Palavras"
+    },
+    {
+      "word": "MÉDICO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ABRAÇO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CRISTAL",
+      "category": "Palavras"
+    },
+    {
+      "word": "RODA",
+      "category": "Palavras"
+    },
+    {
+      "word": "MÁQUINA",
+      "category": "Palavras"
+    },
+    {
+      "word": "PAREDE",
+      "category": "Palavras"
+    },
+    {
+      "word": "ALGODÃO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ESCADA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CARRO",
+      "category": "Palavras"
+    },
+    {
+      "word": "URSO",
+      "category": "Palavras"
+    },
+    {
+      "word": "FORÇA",
+      "category": "Palavras"
+    },
+    {
+      "word": "NOZ",
+      "category": "Palavras"
+    },
+    {
+      "word": "LAGO",
+      "category": "Palavras"
+    },
+    {
+      "word": "REDE",
+      "category": "Palavras"
+    },
+    {
+      "word": "PEIXE",
+      "category": "Palavras"
+    },
+    {
+      "word": "PIPA",
+      "category": "Palavras"
+    },
+    {
+      "word": "RELÓGIO",
+      "category": "Palavras"
+    },
+    {
+      "word": "TRABALHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "AMARELO",
+      "category": "Palavras"
+    },
+    {
+      "word": "BOLO",
+      "category": "Palavras"
+    },
+    {
+      "word": "PIPOCA",
+      "category": "Palavras"
+    },
+    {
+      "word": "MACACO",
+      "category": "Palavras"
+    },
+    {
+      "word": "CORUJA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CACHORRO",
+      "category": "Palavras"
+    },
+    {
+      "word": "LOUSA",
+      "category": "Palavras"
+    },
+    {
+      "word": "CANTO",
+      "category": "Palavras"
+    },
+    {
+      "word": "NINHO",
+      "category": "Palavras"
+    },
+    {
+      "word": "ÁGUIA",
+      "category": "Palavras"
+    },
+    {
+      "word": "AÇÚCAR",
+      "category": "Palavras"
+    },
+    {
+      "word": "CALÇADA",
+      "category": "Palavras"
+    },
+    {
+      "word": "SOMBRA",
+      "category": "Palavras"
+    },
+    {
+      "word": "BORRACHA",
+      "category": "Palavras"
+    },
+    {
+      "word": "LIMÃO",
+      "category": "Palavras"
+    }
+  ]
+}

@@ -635,7 +635,7 @@ namespace SnakeWords
 
         private static string BlockNoun(int count)
         {
-            if (L10n.IsEnglish) return count == 1 ? "block" : "blocks";
+            if (L10n.Language != GameLanguage.Russian) return count == 1 ? L10n.Tr("блок","block") : L10n.Tr("блоки","blocks");
             int lastTwo = count % 100;
             if (lastTwo >= 11 && lastTwo <= 14) return L10n.Tr("блоков", "blocks");
             if (count % 10 == 1) return L10n.Tr("блок", "block");
@@ -658,7 +658,7 @@ namespace SnakeWords
             {
                 if (i > 0) wordBuilder.Append(' ');
                 if (i < game.CurrentIndex) wordBuilder.Append("<color=#62E2C4>");
-                else if (i == game.CurrentIndex && !game.HardDifficulty) wordBuilder.Append("<color=#F5C26B><u>");
+                else if (i == game.CurrentIndex && !game.HardDifficulty) wordBuilder.Append("<color=#FFDC6C><u>");
                 else wordBuilder.Append("<color=#AEC6DA>");
                 wordBuilder.Append(target[i]);
                 if (i == game.CurrentIndex && !game.HardDifficulty) wordBuilder.Append("</u>");
@@ -736,7 +736,7 @@ namespace SnakeWords
             UIFactory.SetBounds(wordProgress.transform, .092f, wordBottom + gap * .35f, .67f, wordBottom + footerHeight);
             float meterY = wordBottom + footerHeight * .53f;
             if (wordMeterFill)
-                UIFactory.SetBounds(wordMeterFill.parent, .70f, meterY - .002f, .905f, meterY + .002f);
+                UIFactory.SetBounds(wordMeterFill.parent, .70f, meterY - .0035f, .905f, meterY + .0035f);
             UIFactory.SetBounds(feedbackImage.transform, .092f, wordBottom, .908f, wordBottom + .002f);
             float quoteTop = wordBottom - gap;
             float quoteBottom = quoteTop - Mathf.Clamp(.132f * aspect, .068f, .086f);

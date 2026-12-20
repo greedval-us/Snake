@@ -272,6 +272,7 @@ namespace SnakeWords
             save = new SaveManager();
             progression = new ProgressionService(save);
             cosmetics = new CosmeticService(save, progression);
+            SyncRecords();
             purchases = new PurchaseService(save, PurchaseProviderFactory.Create(Resources.Load<PurchaseConfig>("PurchaseConfig")));
             adConfig = Resources.Load<RewardedAdsConfig>("RewardedAdsConfig");
             ConfigureInterstitialAds(InterstitialAdProviderFactory.Create(adConfig), null);
@@ -311,8 +312,61 @@ namespace SnakeWords
             else ShowMenu();
         }
 
+        private float cloudNext = 3f, cloudPoll;
+        private bool cloudBusy;
+        private void TickCloud()
+        {
+#if UNITY_ANDROID && !UNITY_EDITOR
+            float now = UnityEngine.Time.realtimeSinceStartup;
+            if (now < cloudPoll || (!cloudBusy && now < cloudNext)) return;
+            cloudPoll = now + .5f;
+            try
+            {
+                using var api = new UnityEngine.AndroidJavaClass("com.asteriagroup.play.GameApplication");
+                if (!cloudBusy)
+                {
+                    cloudNext = now + 90f;
+                    using var unity = new UnityEngine.AndroidJavaClass("com.unity3d.player.UnityPlayer");
+                    using var activity = unity.GetStatic<UnityEngine.AndroidJavaObject>("currentActivity");
+                    api.CallStatic("startCloud", activity);
+                    cloudBusy = true;
+                    return;
+                }
+                string message = api.CallStatic<string>("pollCloud");
+                if (message == "idle") { cloudBusy = false; return; }
+                if (string.IsNullOrEmpty(message)) return;
+                string[] parts = message.Split('\n');
+                int token = int.Parse(parts[0]);
+                string answer = "";
+                try
+                {
+                    if (parts.Length == 3) answer = MergeCloud(parts[1], parts[2]);
+                }
+                finally { api.CallStatic("answerCloud", token, answer); }
+            }
+            catch (System.Exception e)
+            {
+                cloudBusy = false;
+                cloudNext = now + 60f;
+                UnityEngine.Debug.LogWarning("Cloud save deferred: " + e.GetType().Name);
+            }
+#endif
+        }
+
+        private string MergeCloud(string left, string right)
+        {
+            const string key = "SnakeWords.LocalCounterId";
+            if (!PlayerPrefs.HasKey(key)) PlayerPrefs.SetString(key, Guid.NewGuid().ToString("N"));
+            progression.Refresh();
+            string result = save.MergeCloud(left, right, PlayerPrefs.GetString(key));
+            if (State == GameState.MainMenu) Changed?.Invoke();
+            SyncRecords();
+            return result;
+        }
+
         private void Update()
         {
+            TickCloud();
             AdvanceClock(Time.unscaledDeltaTime);
         }
 
@@ -650,6 +704,7 @@ namespace SnakeWords
                     int wordXpBefore = progression.SeasonXp;
                     bool firstWord = !save.HasCompletedFirstWord;
                     progression.RecordSessionWord(WordsCompleted, ref sessionWordsRecorded);
+                    if (firstWord || Settings.wordsCompleted == 100) SyncRecords();
                     if (firstWord) OnFirstWordCompleted?.Invoke(Mode, CampaignLevel);
                     attemptEarnedXp += Mathf.Max(0, progression.SeasonXp - wordXpBefore);
                     modes.OnWordCompleted(scores.WordsCompleted);
@@ -831,11 +886,41 @@ namespace SnakeWords
             Changed?.Invoke();
         }
 
+        private static void SendRecords(int screen, int mask, long[] scores, string message)
+        {
+#if UNITY_ANDROID && !UNITY_EDITOR
+            try
+            {
+                using var player = new UnityEngine.AndroidJavaClass("com.unity3d.player.UnityPlayer");
+                using var activity = player.GetStatic<UnityEngine.AndroidJavaObject>("currentActivity");
+                using var bridge = new UnityEngine.AndroidJavaClass("com.asteriagroup.play.GameApplication");
+                bridge.CallStatic("records", activity, screen, mask, scores, message);
+            }
+            catch (System.Exception e)
+            {
+                UnityEngine.Debug.LogWarning("Play Games unavailable: " + e.GetType().Name);
+            }
+#endif
+        }
+
+        internal void SyncRecords(int screen = 0)
+        {
+            if (progression == null || save == null) return;
+            int mask = (HasCompletedFirstWord ? 1 : 0) | (HasCompletedFirstQuote ? 2 : 0)
+                | (HasEarnedThreeStars ? 4 : 0) | (Settings.maxSnakeLength >= 50 ? 8 : 0)
+                | (Settings.wordsCompleted >= 100 ? 16 : 0);
+            SendRecords(screen, mask, new long[] { ClassicHighScore, progression.TotalStars },
+                L10n.Tr("Google Play Игры недоступны. Рекорды сохранены на устройстве.",
+                    "Play Games unavailable. Your records are saved on this device."));
+        }
+
         private void RecordSession()
         {
             if (sessionRecorded || save == null) return;
             sessionRecorded = true;
+            cloudNext = Time.realtimeSinceStartup + 1f;
             save.RecordGame(Score, SnakeLength, WordsCompleted, Mode, sessionWordsRecorded);
+            SyncRecords();
             sessionWordsRecorded = WordsCompleted;
         }
 
@@ -866,6 +951,7 @@ namespace SnakeWords
         public void PlayButtonClick() => audioManager.PlayButtonClick();
         private void OnApplicationPause(bool paused)
         {
+            if (!paused) cloudNext = Time.realtimeSinceStartup + 2f;
             if (ui) ui.SetShopPreviewsPaused(paused);
             if (!paused) return;
             Pause();
