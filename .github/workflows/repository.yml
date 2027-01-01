@@ -28,13 +28,13 @@ jobs:
           fi
 
           for file in Library/cache Logs/Editor.log Reports/test.xml Builds/game.aab \
-            .env .agents/config .codex/config.toml AGENTS.md Assets/google-services.json \
+            .env .agents/config .codex/config.toml .codex-rules/state AGENTS.local.md AGENTS.override.md Assets/google-services.json \
             Assets/google-services.json.meta Assets/upload.jks Assets/upload.keystore \
             Assets/AddressableAssetsData/Android/addressables_content_state.bin; do
             git check-ignore --no-index -q -- "$file" || { echo "Missing ignore rule for $file"; exit 1; }
           done
 
-          git ls-files --error-unmatch -- Packages/manifest.json Packages/packages-lock.json \
+          git ls-files --error-unmatch -- AGENTS.md Packages/manifest.json Packages/packages-lock.json \
             ProjectSettings/ProjectSettings.asset ProjectSettings/ProjectVersion.txt \
             Assets/Scenes/Boot.unity Assets/Scenes/MainMenu.unity Assets/Scenes/Game.unity >/dev/null
           if git grep --cached -qE '^[[:space:]]*((AndroidKeystoreName|AndroidKeyaliasName|googlePlayPublicKey|appKey|rewardedAdUnitId|interstitialAdUnitId):[[:blank:]]*[^[:space:]]|androidUseCustomKeystore: 1)' \
